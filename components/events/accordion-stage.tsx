@@ -31,14 +31,14 @@ function computeBladeWidths(totalCount: number) {
   return { activeW, inactiveW };
 }
 
-/* ─── per-event accent colours that bleed from each poster ──────────── */
+/* ─── per-event accent colours (no purple) ──────────────────────────── */
 const ACCENTS: Record<string, { from: string; via: string }> = {
-  "mogoj-dholai": { from: "#e84525", via: "#c0391e" },
-  hojohborolo: { from: "#f5c518", via: "#c9a010" },
-  "data-nilaam": { from: "#3b5bdb", via: "#6741d9" },
-  "hack-sangram": { from: "#8b0000", via: "#350000" },
-  bgmi: { from: "#00a88f", via: "#0b4e5b" },
-  "real-cricket": { from: "#1d72b8", via: "#0d47a1" },
+  "mogoj-dholai": { from: "#e84525", via: "#050308" },
+  hojohborolo: { from: "#f5c518", via: "#050308" },
+  "data-nilaam": { from: "#3b5bdb", via: "#050308" },
+  "hack-sangram": { from: "#d2ccb6", via: "#050308" },
+  bgmi: { from: "#00a88f", via: "#050308" },
+  "real-cricket": { from: "#1d72b8", via: "#050308" },
 };
 
 /* ─── small sub-components ──────────────────────────────────────────── */
@@ -184,7 +184,7 @@ export function BladeGlitchOverlay({ imagePath }: { imagePath: string }) {
         className="blade-glitch-rgb absolute inset-0 bg-cover bg-top mix-blend-hard-light"
         style={{
           backgroundImage: `url(${imagePath})`,
-          boxShadow: "inset 0 0 0 9999px rgba(154, 77, 255, 0.4)",
+          boxShadow: "inset 0 0 0 9999px rgba(233, 223, 197, 0.3)",
           transform: "translate3d(-14px, 0, 0)",
           animationDelay: "45ms",
         }}
@@ -298,7 +298,7 @@ function Blade({
         ...(SKEW > 0
           ? { transform: `skewX(-${SKEW}deg)`, transformOrigin: "bottom left" }
           : {}),
-        transition: "flex-basis 0.55s cubic-bezier(0.7,0,0.1,1)",
+        transition: "flex-basis 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
       }}
       data-blade={event.slug}
     >
@@ -316,7 +316,7 @@ function Blade({
         {/* poster image — desaturated when inactive */}
         <div
           className={cn(
-            "absolute inset-0 transition-all duration-500",
+            "absolute inset-0 transition-opacity duration-500 ease-out",
             isActive ? "opacity-100 grayscale-0" : "opacity-30 grayscale",
           )}
         >
@@ -335,21 +335,21 @@ function Blade({
           <BladeGlitchOverlay key={`${event.id}-${index}`} imagePath={event.imagePath} />
         )} */}
 
-        {/* gradient overlay — translucent scrim so poster artwork spans throughout the blade */}
+        {/* blackish gradient overlay — synced with #050308 void */}
         <div
-          className="absolute inset-0 transition-all duration-500"
+          className="absolute inset-0 transition-opacity duration-500 ease-out"
           style={{
             background: isActive
-              ? `linear-gradient(105deg, rgba(5,3,8,0.74) 0%, rgba(5,3,8,0.56) 36%, ${accent.from}18 68%, transparent 100%)`
+              ? "linear-gradient(105deg, rgba(5,3,8,0.82) 0%, rgba(5,3,8,0.55) 38%, rgba(5,3,8,0.12) 72%, transparent 100%)"
               : "linear-gradient(to right, #050308 25%, rgba(5,3,8,0.75) 100%)",
           }}
         />
 
-        {/* halftone dot layer */}
+        {/* subtle sand halftone dot layer */}
         <div
-          className="pointer-events-none absolute inset-0 opacity-20 transition-opacity duration-500"
+          className="pointer-events-none absolute inset-0 opacity-15 transition-opacity duration-500 ease-out"
           style={{
-            backgroundImage: `radial-gradient(${isActive ? accent.from : "#e40908"} 1.2px, transparent 1.6px)`,
+            backgroundImage: "radial-gradient(rgba(233,223,197,0.5) 1.2px, transparent 1.6px)",
             backgroundSize: "11px 11px",
             maskImage: "linear-gradient(115deg, #000 0%, transparent 55%)",
             WebkitMaskImage:
@@ -383,8 +383,8 @@ function Blade({
         {/* ── EXPANDED: detail panel ── */}
         <div
           className={cn(
-            "absolute inset-0 flex transition-opacity duration-300 delay-100",
-            isActive ? "opacity-100" : "opacity-0 pointer-events-none",
+            "absolute inset-0 flex transition-opacity duration-400 ease-out",
+            isActive ? "opacity-100 delay-75" : "opacity-0 pointer-events-none",
           )}
           aria-hidden={!isActive}
         >

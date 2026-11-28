@@ -3,6 +3,7 @@ import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 import { gsap, registerGsap } from "@/lib/gsap";
 import { siteContent } from "@/lib/content";
+import { Button } from "@/components/ui/button";
 
 const KernelCore = dynamic(() => import("@/components/effects/kernel-core").then((m) => m.KernelCore), { ssr: false });
 
@@ -90,7 +91,7 @@ export function WhatIs() {
         <div aria-hidden className="halftone absolute -right-10 top-0 h-2/3 w-[55vw] rotate-180 opacity-40" />
         <div className="container grid h-full items-center gap-4 pt-16 md:grid-cols-2 md:gap-10 md:pt-0">
           <div data-orbit className="relative mx-auto aspect-square w-[min(82vw,42svh)] md:w-[min(46vw,78svh)]">
-            <div aria-hidden className="pointer-events-none absolute inset-6 rounded-full bg-[radial-gradient(circle,rgba(228,9,8,0.22)_0%,rgba(154,77,255,0.08)_42%,transparent_70%)]" />
+            <div aria-hidden className="pointer-events-none absolute inset-6 rounded-full bg-[radial-gradient(circle,rgba(228,9,8,0.22)_0%,rgba(233,223,197,0.06)_42%,transparent_70%)]" />
             <div className="pointer-events-none absolute left-1/2 top-1/2 z-0 aspect-square w-[26%] -translate-x-1/2 -translate-y-1/2">
               <KernelCore className="absolute inset-0" />
             </div>
@@ -213,9 +214,9 @@ export function WhatIs() {
               {LAYERS.map((l) => (<span key={l.k} data-pbar className="h-1 w-12 origin-left bg-sand/30 md:w-16" />))}
             </div>
             <div className="mt-8 hidden md:block">
-              <span className="inline-flex items-center justify-center px-7 py-3 font-mono text-xs font-bold uppercase tracking-[0.18em] text-sand [clip-path:var(--shard)] shadow-[inset_0_0_0_1.5px_var(--sand)] select-none">
+              <Button href="/about" variant="secondary">
                 About KERNEL
-              </span>
+              </Button>
             </div>
           </div>
         </div>
@@ -237,9 +238,9 @@ export function WhatIs() {
         ))}
       </dl>
       <div className="container pb-section md:hidden">
-        <span className="inline-flex items-center justify-center px-7 py-3 font-mono text-xs font-bold uppercase tracking-[0.18em] text-sand [clip-path:var(--shard)] shadow-[inset_0_0_0_1.5px_var(--sand)] select-none">
+        <Button href="/about" variant="secondary">
           About KERNEL
-        </span>
+        </Button>
       </div>
     </section>
   );

@@ -78,7 +78,7 @@ const ORBIT_CONFIGS: OrbitConfig[] = [
     tiltZ: -14,
     speed: 36,
     initialAngle: 45,
-    color: "#9a4dff", // Volt Purple
+    color: "#3b82f6", // Cobalt Blue (no purple)
     icon: "⏱",
   },
   {
@@ -896,32 +896,33 @@ export function EventOrbitalStage({
       })()}
 
       <main className="relative min-h-screen w-full bg-void text-sand overflow-x-hidden pt-[var(--nav-h)]">
-        {/* ── Atmospheric Sci-Fi Arena Lighting ───────────────────────── */}
+        {/* ── Obsidian Architectural Arena Backdrop (No Red Gradient) ─── */}
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_75%_35%,rgba(228,9,8,0.22)_0%,rgba(180,20,10,0.08)_45%,transparent_70%)]"
+          className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_70%_30%,rgba(26,26,34,0.65)_0%,rgba(5,3,8,0.96)_60%,#050308_100%)]"
         />
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(circle_at_20%_75%,rgba(228,9,8,0.12)_0%,transparent_50%)]"
+          className="pointer-events-none absolute inset-0 z-0 opacity-[0.045]"
+          style={{
+            backgroundImage:
+              "linear-gradient(to right, #e9dfc5 1px, transparent 1px), linear-gradient(to bottom, #e9dfc5 1px, transparent 1px)",
+            backgroundSize: "88px 88px",
+          }}
         />
-        <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-20" />
+        <div aria-hidden className="halftone pointer-events-none absolute inset-0 opacity-[0.06]" />
 
-        {/* ── Top Shard Navigation ────────────────────────────────────── */}
+        {/* ── Top Navigation ──────────────────────────────────────────── */}
         <nav
           aria-label="Event navigation"
           className="relative z-30 mx-auto flex w-full max-w-[1440px] items-center justify-between px-4 sm:px-8 pt-4 pb-2"
         >
           <Link
             href="/events"
-            className="group relative inline-flex items-center px-4 sm:px-5 py-2 text-xs sm:text-[13px] font-mono font-bold tracking-widest text-black bg-white hover:bg-[#f3ede2] transition-all duration-200 active:scale-95 shadow-[0_2px_12px_rgba(255,255,255,0.18)]"
-            style={{
-              clipPath:
-                "polygon(12px 0%, calc(100% - 12px) 0%, 100% 50%, calc(100% - 12px) 100%, 12px 100%, 0% 50%)",
-            }}
+            className="kbtn kbtn-secondary !px-4 !py-2 !text-xs"
           >
-            <span className="flex items-center gap-1.5">
-              <span className="text-sm font-black transition-transform group-hover:-translate-x-0.5">‹</span>
+            <span className="kbtn-label flex items-center gap-1.5">
+              <span aria-hidden>‹</span>
               <span>ALL EVENTS</span>
             </span>
           </Link>
@@ -930,15 +931,11 @@ export function EventOrbitalStage({
             {prevEvent && (
               <Link
                 href={`/events/${prevEvent.slug}`}
-                className="group relative inline-flex items-center px-3.5 sm:px-4 py-2 text-xs sm:text-[13px] font-mono font-bold tracking-widest text-black bg-white hover:bg-[#f3ede2] transition-all duration-200 active:scale-95 shadow-[0_2px_12px_rgba(255,255,255,0.18)]"
-                style={{
-                  clipPath:
-                    "polygon(12px 0%, calc(100% - 12px) 0%, 100% 50%, calc(100% - 12px) 100%, 12px 100%, 0% 50%)",
-                }}
+                className="kbtn kbtn-secondary !px-3.5 sm:!px-4 !py-2 !text-xs"
                 title={`Previous: ${prevEvent.title}`}
               >
-                <span className="flex items-center gap-1">
-                  <span className="text-sm font-black transition-transform group-hover:-translate-x-0.5">‹</span>
+                <span className="kbtn-label flex items-center gap-1">
+                  <span aria-hidden>‹</span>
                   <span>PREV</span>
                 </span>
               </Link>
@@ -947,16 +944,12 @@ export function EventOrbitalStage({
             {nextEvent && (
               <Link
                 href={`/events/${nextEvent.slug}`}
-                className="group relative inline-flex items-center px-3.5 sm:px-4 py-2 text-xs sm:text-[13px] font-mono font-bold tracking-widest text-black bg-white hover:bg-[#f3ede2] transition-all duration-200 active:scale-95 shadow-[0_2px_12px_rgba(255,255,255,0.18)]"
-                style={{
-                  clipPath:
-                    "polygon(12px 0%, calc(100% - 12px) 0%, 100% 50%, calc(100% - 12px) 100%, 12px 100%, 0% 50%)",
-                }}
+                className="kbtn kbtn-secondary !px-3.5 sm:!px-4 !py-2 !text-xs"
                 title={`Next: ${nextEvent.title}`}
               >
-                <span className="flex items-center gap-1">
+                <span className="kbtn-label flex items-center gap-1">
                   <span>NEXT</span>
-                  <span className="text-sm font-black transition-transform group-hover:translate-x-0.5">›</span>
+                  <span aria-hidden>›</span>
                 </span>
               </Link>
             )}
@@ -1226,9 +1219,9 @@ export function EventOrbitalStage({
                       transform: "rotateY(180deg)",
                       overflow: "hidden",
                       borderRadius: 18,
-                      border: "2.5px solid #9a4dff",
+                      border: "2.5px solid #e40908",
                       boxShadow:
-                        "0 0 70px rgba(154,77,255,0.5), 0 0 28px rgba(154,77,255,0.35), inset 0 0 32px rgba(255,255,255,0.07)",
+                        "0 0 70px rgba(228,9,8,0.45), 0 0 28px rgba(228,9,8,0.3), inset 0 0 32px rgba(255,255,255,0.07)",
                     }}
                   >
                     <Image
@@ -1268,7 +1261,7 @@ export function EventOrbitalStage({
                       <h2
                         className="display text-center text-xl sm:text-2xl uppercase leading-tight"
                         style={{
-                          background: "linear-gradient(180deg,#fff 0%,#9a4dff 100%)",
+                          background: "linear-gradient(180deg,#fff 0%,#e9dfc5 100%)",
                           WebkitBackgroundClip: "text",
                           WebkitTextFillColor: "transparent",
                           wordBreak: "keep-all",
@@ -1436,12 +1429,12 @@ export function EventOrbitalStage({
             </div>
 
             {/* Tagline */}
-            <p className="font-display italic font-bold text-base sm:text-lg uppercase tracking-wide text-sand mb-4 drop-shadow-sm">
+            <p className="display text-base sm:text-lg text-sand mb-4 drop-shadow-sm">
               {event.tagline}
             </p>
 
             {/* Rich Overview Summary with Highlighted Keywords */}
-            <p className="text-sm sm:text-[15px] leading-relaxed text-sand/80 mb-6 max-w-prose font-sans">
+            <p className="text-sm sm:text-[15px] leading-relaxed text-sand/80 mb-6 max-w-prose font-body">
               {dossier.overviewSummary.map((part, pIdx) => (
                 <span key={pIdx}>
                   {part.prefix}
@@ -1457,7 +1450,7 @@ export function EventOrbitalStage({
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-5 border-t border-white/10">
               {/* Event Details */}
               <div>
-                <h2 className="font-display font-black text-base sm:text-lg uppercase tracking-widest text-[#ff3b30] border-b border-[#ff3b30]/40 pb-1.5 mb-3.5">
+                <h2 className="display text-base sm:text-lg tracking-wide text-[#ff3b30] border-b border-[#ff3b30]/40 pb-1.5 mb-3.5">
                   EVENT DETAILS
                 </h2>
                 <div className="space-y-3 font-mono text-sm sm:text-[15px] font-semibold text-sand/90">
@@ -1500,11 +1493,11 @@ export function EventOrbitalStage({
 
               {/* Prize Pool */}
               <div>
-                <h2 className="font-display font-black text-base sm:text-lg uppercase tracking-widest text-[#ff3b30] border-b border-[#ff3b30]/40 pb-1.5 mb-3.5">
+                <h2 className="display text-base sm:text-lg tracking-wide text-[#ff3b30] border-b border-[#ff3b30]/40 pb-1.5 mb-3.5">
                   PRIZE POOL
                 </h2>
                 <div className="pt-2">
-                  <span className="font-mono text-4xl sm:text-5xl lg:text-[3.25rem] font-black text-white tracking-tight drop-shadow-[0_0_28px_rgba(228,9,8,0.5)] leading-none">
+                  <span className="condensed text-4xl sm:text-5xl lg:text-[3.5rem] text-white tracking-tight drop-shadow-[0_0_28px_rgba(228,9,8,0.5)] leading-none">
                     {dossier.prizePool.startsWith("₹") ? dossier.prizePool : `₹${dossier.prizePool}`}
                   </span>
                 </div>
@@ -1523,11 +1516,11 @@ export function EventOrbitalStage({
             <div className="lg:col-span-8 space-y-12">
               {/* Event Rules */}
               <div>
-                <h2 className="font-display font-black text-2xl sm:text-3xl uppercase tracking-widest text-[#ff3b30] drop-shadow-[0_0_16px_rgba(255,59,48,0.35)]">
+                <h2 className="display text-2xl sm:text-3xl tracking-wide text-[#ff3b30] drop-shadow-[0_0_16px_rgba(255,59,48,0.35)]">
                   EVENT RULES
                 </h2>
                 <div className="h-0.5 w-full bg-[#ff3b30] mt-2.5 mb-6 shadow-[0_0_8px_#ff3b30]" />
-                <ul className="space-y-4 font-sans text-sm sm:text-[15px] leading-relaxed text-sand/85">
+                <ul className="space-y-4 font-body text-sm sm:text-[15px] leading-relaxed text-sand/85">
                   {dossier.rules.map((rule, idx) => (
                     <li key={idx} className="flex items-start gap-3">
                       <span className="text-[#ff3b30] text-lg leading-none mt-0.5 select-none font-bold">
@@ -1547,7 +1540,7 @@ export function EventOrbitalStage({
 
               {/* Event Format */}
               <div>
-                <h2 className="font-display font-black text-2xl sm:text-3xl uppercase tracking-widest text-[#ff3b30] drop-shadow-[0_0_16px_rgba(255,59,48,0.35)]">
+                <h2 className="display text-2xl sm:text-3xl tracking-wide text-[#ff3b30] drop-shadow-[0_0_16px_rgba(255,59,48,0.35)]">
                   EVENT FORMAT
                 </h2>
                 <div className="h-0.5 w-full bg-[#ff3b30] mt-2.5 mb-6 shadow-[0_0_8px_#ff3b30]" />
@@ -1558,7 +1551,7 @@ export function EventOrbitalStage({
                         <span className="h-2 w-2 rounded-full bg-[#ff3b30] shadow-[0_0_8px_#ff3b30]" />
                         {fmt.roundTitle}
                       </h3>
-                      <ul className="space-y-3 font-sans text-sm sm:text-[15px] leading-relaxed text-sand/80 pl-3">
+                      <ul className="space-y-3 font-body text-sm sm:text-[15px] leading-relaxed text-sand/80 pl-3">
                         {fmt.points.map((pt, pIdx) => (
                           <li key={pIdx} className="flex items-start gap-3">
                             <span className="text-[#ff3b30] text-lg leading-none mt-0.5 select-none font-bold">
@@ -1585,7 +1578,7 @@ export function EventOrbitalStage({
             {/* Right Column (~32%): Contacts */}
             <div className="lg:col-span-4 space-y-6">
               <div>
-                <h2 className="font-display font-black text-2xl sm:text-3xl uppercase tracking-widest text-[#ff3b30] drop-shadow-[0_0_16px_rgba(255,59,48,0.35)]">
+                <h2 className="display text-2xl sm:text-3xl tracking-wide text-[#ff3b30] drop-shadow-[0_0_16px_rgba(255,59,48,0.35)]">
                   CONTACT
                 </h2>
                 <div className="h-0.5 w-full bg-[#ff3b30] mt-2.5 mb-6 shadow-[0_0_8px_#ff3b30]" />
@@ -1622,38 +1615,30 @@ export function EventOrbitalStage({
               href={brochureUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group relative inline-flex items-center px-5 sm:px-7 py-2.5 sm:py-3 text-xs sm:text-sm font-mono font-black tracking-widest text-black bg-white hover:bg-[#f3ede2] transition-all duration-200 active:scale-95 shadow-[0_4px_24px_rgba(0,0,0,0.65)] cursor-pointer"
-              style={{
-                clipPath:
-                  "polygon(12px 0%, calc(100% - 12px) 0%, 100% 50%, calc(100% - 12px) 100%, 12px 100%, 0% 50%)",
-              }}
+              className="kbtn kbtn-secondary !bg-void/90 !px-5 sm:!px-6 !py-2.5 !text-xs sm:!text-sm backdrop-blur-md"
               title={`View ${event.title} Information Brochure (PDF)`}
             >
-              <span className="flex items-center gap-2">
+              <span className="kbtn-label flex items-center gap-2">
                 <span>DETAILS</span>
-                <span className="text-sm">📄</span>
+                <span aria-hidden>↗</span>
               </span>
             </a>
           ) : (
             <button
               type="button"
               onClick={toggleDetailsScroll}
-              className="group relative inline-flex items-center px-5 sm:px-7 py-2.5 sm:py-3 text-xs sm:text-sm font-mono font-black tracking-widest text-black bg-white hover:bg-[#f3ede2] transition-all duration-200 active:scale-95 shadow-[0_4px_24px_rgba(0,0,0,0.65)] cursor-pointer"
-              style={{
-                clipPath:
-                  "polygon(12px 0%, calc(100% - 12px) 0%, 100% 50%, calc(100% - 12px) 100%, 12px 100%, 0% 50%)",
-              }}
+              className="kbtn kbtn-secondary !bg-void/90 !px-5 sm:!px-6 !py-2.5 !text-xs sm:!text-sm backdrop-blur-md"
             >
-              <span className="flex items-center gap-2">
+              <span className="kbtn-label flex items-center gap-2">
                 {!isScrolledToDetails ? (
                   <>
                     <span>DETAILS</span>
-                    <span className="text-sm">📄</span>
+                    <span aria-hidden>↓</span>
                   </>
                 ) : (
                   <>
                     <span>OVERVIEW</span>
-                    <span className="text-sm text-[#ff3b30]">✦</span>
+                    <span aria-hidden>↑</span>
                   </>
                 )}
               </span>
@@ -1664,17 +1649,13 @@ export function EventOrbitalStage({
           <button
             type="button"
             onClick={handleShare}
-            className="group relative inline-flex items-center px-5 sm:px-7 py-2.5 sm:py-3 text-xs sm:text-sm font-mono font-black tracking-widest transition-all duration-200 active:scale-95 shadow-[0_4px_24px_rgba(0,0,0,0.65)] cursor-pointer"
-            style={{
-              clipPath:
-                "polygon(12px 0%, calc(100% - 12px) 0%, 100% 50%, calc(100% - 12px) 100%, 12px 100%, 0% 50%)",
-              color: showShareSheet ? "#ffffff" : "#000000",
-              background: showShareSheet ? "#e40908" : "#ffffff",
-            }}
+            className={`kbtn !px-5 sm:!px-6 !py-2.5 !text-xs sm:!text-sm backdrop-blur-md ${
+              showShareSheet ? "kbtn-primary" : "kbtn-secondary !bg-void/90"
+            }`}
           >
-            <span className="flex items-center gap-2">
+            <span className="kbtn-label flex items-center gap-2">
               <span>SHARE</span>
-              <span className="text-sm">↗</span>
+              <span aria-hidden>↗</span>
             </span>
           </button>
 
@@ -1684,15 +1665,11 @@ export function EventOrbitalStage({
               href={event.registrationUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group relative inline-flex items-center px-5 sm:px-7 py-2.5 sm:py-3 text-xs sm:text-sm font-mono font-black tracking-widest text-white bg-signal hover:bg-[#c80706] border border-signal hover:border-red-400 transition-all duration-200 active:scale-95 shadow-[0_0_24px_rgba(228,9,8,0.5)] hover:shadow-[0_0_32px_rgba(228,9,8,0.7)] cursor-pointer"
-              style={{
-                clipPath:
-                  "polygon(12px 0%, calc(100% - 12px) 0%, 100% 50%, calc(100% - 12px) 100%, 12px 100%, 0% 50%)",
-              }}
+              className="kbtn kbtn-primary !px-5 sm:!px-6 !py-2.5 !text-xs sm:!text-sm"
             >
-              <span className="flex items-center gap-2.5">
+              <span className="kbtn-label flex items-center gap-2">
                 <span>REGISTER</span>
-                <span className="h-2 w-2 rounded-full bg-white animate-pulse shadow-[0_0_8px_#ffffff]" />
+                <span className="h-2 w-2 rounded-full bg-white animate-pulse" />
               </span>
             </a>
           ) : (
@@ -1701,15 +1678,10 @@ export function EventOrbitalStage({
               onClick={() =>
                 alert("Registrations for this event are opening shortly. Stay tuned!")
               }
-              className="group relative inline-flex items-center px-5 sm:px-7 py-2.5 sm:py-3 text-xs sm:text-sm font-mono font-black tracking-widest text-amber-200/90 bg-[#161208]/90 border border-amber-500/40 hover:border-amber-400/60 transition-all duration-200 cursor-pointer active:scale-95 shadow-[0_0_20px_rgba(245,158,11,0.2)]"
-              style={{
-                clipPath:
-                  "polygon(12px 0%, calc(100% - 12px) 0%, 100% 50%, calc(100% - 12px) 100%, 12px 100%, 0% 50%)",
-              }}
+              className="kbtn kbtn-secondary !bg-void/90 !px-5 sm:!px-6 !py-2.5 !text-xs sm:!text-sm opacity-75 backdrop-blur-md"
             >
-              <span className="flex items-center gap-2">
+              <span className="kbtn-label flex items-center gap-2">
                 <span>COMING SOON</span>
-                <span className="text-sm">⏳</span>
               </span>
             </button>
           )}

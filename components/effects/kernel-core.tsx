@@ -42,7 +42,7 @@ export function KernelCore({ className }: { className?: string }) {
     const ringMat = new THREE.MeshBasicMaterial({ color: 0xe9dfc5 });
     const ring1 = new THREE.Mesh(ringGeo, ringMat);
     ring1.rotation.set(1.15, 0.25, 0.2);
-    const ringMat2 = new THREE.MeshBasicMaterial({ color: 0x9a4dff });
+    const ringMat2 = new THREE.MeshBasicMaterial({ color: 0xe9dfc5 });
     const ring2 = new THREE.Mesh(ringGeo, ringMat2);
     ring2.scale.setScalar(0.82);
     ring2.rotation.set(0.35, 0.9, 1.1);
@@ -65,7 +65,7 @@ export function KernelCore({ className }: { className?: string }) {
     scene.add(new THREE.AmbientLight(0xffffff, 0.55));
     const key = new THREE.DirectionalLight(0xffffff, 2.2);
     key.position.set(3, 4, 5);
-    const rim = new THREE.PointLight(0x9a4dff, 60, 14);
+    const rim = new THREE.PointLight(0xe40908, 60, 14);
     rim.position.set(-4, -1, 2);
     scene.add(key, rim);
 

@@ -247,7 +247,7 @@ export function CommitteeShowcase() {
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute bottom-0 left-0 h-[450px] w-[500px] bg-[radial-gradient(circle,rgba(154,77,255,0.08),transparent_70%)] blur-[100px]"
+        className="pointer-events-none absolute bottom-0 left-0 h-[450px] w-[500px] bg-[radial-gradient(circle,rgba(228,9,8,0.08),transparent_70%)] blur-[100px]"
       />
 
       <div className="container relative z-10 max-w-7xl mx-auto px-4 sm:px-6">
