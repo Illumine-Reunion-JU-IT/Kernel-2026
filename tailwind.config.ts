@@ -14,7 +14,7 @@ const config: Config = {
         /* Green dropped: these now map to the poster's charcoal blacks. */
         forest: { DEFAULT: "#0f0f13", deep: "#09090c", soft: "#1a1a20" },
         sand: { DEFAULT: "#E9DFC5", dim: "#B6B39F" },
-        volt: "#9A4DFF",
+        volt: "#E40908",
         signal: "#E40908",
         void: "#050308"
       },
