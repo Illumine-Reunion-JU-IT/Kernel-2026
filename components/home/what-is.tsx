@@ -73,14 +73,14 @@ export function WhatIs() {
   return (
     <section ref={root} id="what-is" aria-labelledby="what-title">
       {/* Continues straight from the red flood that ends the hero */}
-      <div data-slab className="relative overflow-hidden bg-signal pb-[max(4.5rem,9vw)] pt-12 text-void [clip-path:polygon(0_0,100%_0,100%_100%,0_calc(100%-6vw))] md:pt-16">
+      <div data-slab className="relative overflow-hidden bg-signal pb-[max(4.9rem,9.8vw)] pt-14 text-void [clip-path:polygon(0_0,100%_0,100%_100%,0_calc(100%-6vw))] md:pt-20">
         <div aria-hidden className="absolute inset-y-0 right-[8%] w-[2px] bg-void/25" />
         <div className="container relative">
-          <h2 id="what-title" className="display text-[clamp(2.2rem,6vw,4.75rem)] leading-[0.86]">
+          <h2 id="what-title" className="display text-[clamp(2.4rem,10.5vw,9.1rem)] leading-[0.82]">
             <span data-w1 className="block">What is</span>
-            <span data-w2 className="block pl-[8vw] md:pl-[18vw]">Kernel?</span>
+            <span data-w2 className="block pl-[5.6vw] md:pl-[12.6vw]">Kernel?</span>
           </h2>
-          <p data-slab-copy className="mt-6 max-w-2xl text-lg font-semibold leading-snug md:text-2xl">
+          <p data-slab-copy className="mt-7 max-w-xl text-base font-semibold leading-snug md:text-2xl">
             The annual college event of Jadavpur University. A convergence of ideas, innovation, competition and culture, run by the Department of Information Technology.
           </p>
         </div>

@@ -252,7 +252,7 @@ function Blade({
   onMouseEnter,
 }: BladeProps) {
   const router = useRouter();
-  const accent = ACCENTS[event.slug] ?? { from: "#e40908", via: "#8b0000" };
+  // const accent = ACCENTS[event.slug] ?? { from: "#e40908", via: "#8b0000" };
   const idx = String(index + 1).padStart(2, "0");
 
   /*

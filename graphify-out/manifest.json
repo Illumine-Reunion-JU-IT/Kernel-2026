@@ -6,9 +6,9 @@
     "semantic_hash": "ed69d0b7e09056d44d1b32ce6d32033d"
   },
   "app/about/page.tsx": {
-    "mtime": 1795784860.9009013,
-    "seen": 1795785969.875315,
-    "ast_hash": "a136560c57b3865e48ebf1d8264d158a",
+    "mtime": 1795929348.950315,
+    "seen": 1795930625.213465,
+    "ast_hash": "7ed2dd8b3205f90c3baa84d133f28c6f",
     "semantic_hash": ""
   },
   "app/contact/page.tsx": {
@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "app/privacy/page.tsx": {
-    "mtime": 1795784860.9022157,
-    "seen": 1795785969.875326,
-    "ast_hash": "818b48fece64ac7ab7f873be3b53c557",
+    "mtime": 1795929348.951,
+    "seen": 1795930625.213475,
+    "ast_hash": "bbcbaecba2d464aec0aaa710c526fc5e",
     "semantic_hash": ""
   },
   "app/robots.ts": {
@@ -78,9 +78,9 @@
     "semantic_hash": ""
   },
   "app/speakers/page.tsx": {
-    "mtime": 1795784860.9023745,
-    "seen": 1795785969.875328,
-    "ast_hash": "7c79a6789daaa1437bc1bf48a3b4c2da",
+    "mtime": 1795929348.9511456,
+    "seen": 1795930625.2134771,
+    "ast_hash": "16792065ddfe9b3635d17f615ea7c170",
     "semantic_hash": ""
   },
   "app/sponsors/page.tsx": {
@@ -192,9 +192,9 @@
     "semantic_hash": ""
   },
   "components/effects/kernel-core.tsx": {
-    "mtime": 1795784860.90391,
-    "seen": 1795785969.875343,
-    "ast_hash": "9883c08848b0638f7b489bdcaeb75a24",
+    "mtime": 1795929348.951758,
+    "seen": 1795930625.213492,
+    "ast_hash": "ca3a910b761f02d4084a061194e736f7",
     "semantic_hash": ""
   },
   "components/effects/preloader.tsx": {
@@ -264,15 +264,15 @@
     "semantic_hash": ""
   },
   "components/home/hero-section.tsx": {
-    "mtime": 1795784860.905345,
-    "seen": 1795785969.8753521,
-    "ast_hash": "fabe8ff39f9132b644262be68ce3fe83",
+    "mtime": 1795929348.9527597,
+    "seen": 1795930625.213502,
+    "ast_hash": "c99102c983b4e44efb7a0799e82383d5",
     "semantic_hash": ""
   },
   "components/home/marquee.tsx": {
-    "mtime": 1795784860.9054656,
-    "seen": 1795785969.875353,
-    "ast_hash": "2d8069fb707793112ef71d6873d2e840",
+    "mtime": 1795929348.9528956,
+    "seen": 1795930625.213502,
+    "ast_hash": "48ffdf9e788a1eaffcb346cd0118dbbc",
     "semantic_hash": ""
   },
   "components/home/scroll-reveal.tsx": {
@@ -300,9 +300,9 @@
     "semantic_hash": ""
   },
   "components/home/what-is.tsx": {
-    "mtime": 1795784860.9063675,
-    "seen": 1795785969.8753548,
-    "ast_hash": "4563a00777366130b730c71bf863b437",
+    "mtime": 1795930859.110518,
+    "seen": 1795930883.515646,
+    "ast_hash": "62ae1d2910ba5929bc95f2cb68035972",
     "semantic_hash": ""
   },
   "components/navigation/footer.tsx": {
@@ -522,9 +522,9 @@
     "semantic_hash": "d33d8e97ee8d52dab9801549a185bbe3"
   },
   "tailwind.config.ts": {
-    "mtime": 1795784860.916043,
-    "seen": 1795785969.87538,
-    "ast_hash": "faf6d0513f425a70b9eaefa0646e34e0",
+    "mtime": 1795929348.953235,
+    "seen": 1795930625.21353,
+    "ast_hash": "78ed542773355c3ebee7e9e37d342641",
     "semantic_hash": ""
   },
   "tsconfig.json": {
@@ -624,9 +624,9 @@
     "semantic_hash": "e3c5ca2d777096dfee5caf7cace51bc6"
   },
   "components/events/accordion-stage.tsx": {
-    "mtime": 1795785938.0772748,
-    "seen": 1795785969.875346,
-    "ast_hash": "d1a7d53383afefd343542097bda2467f",
+    "mtime": 1795930613.8504252,
+    "seen": 1795930625.213495,
+    "ast_hash": "25eec0643074a02477ca1d1166c0ff65",
     "semantic_hash": ""
   },
   "AGENTS.md": {
@@ -762,9 +762,9 @@
     "semantic_hash": ""
   },
   "components/event-orbital-stage.tsx": {
-    "mtime": 1795597873.2413995,
-    "seen": 1795598742.732609,
-    "ast_hash": "cbcc593e3277c91f21c93e2a6b2d4fbf",
+    "mtime": 1795929348.9521368,
+    "seen": 1795930625.213495,
+    "ast_hash": "c23e3c601290c2b5450d59b52aa95ed1",
     "semantic_hash": ""
   },
   "public/images/event_slug_design.jpeg": {
@@ -1110,9 +1110,9 @@
     "semantic_hash": ""
   },
   "components/core-committee/committee-showcase.tsx": {
-    "mtime": 1795784860.9030063,
-    "seen": 1795785969.875341,
-    "ast_hash": "f541235982b473fd74dfe8922ea588f1",
+    "mtime": 1795929348.9513552,
+    "seen": 1795930625.21349,
+    "ast_hash": "bd636d8b40625fed8cf412a3a7dd54c7",
     "semantic_hash": ""
   },
   "scripts/process-committee.js": {

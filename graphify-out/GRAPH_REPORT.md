@@ -1,17 +1,17 @@
-# Graph Report - Kernel-2026  (2026-11-27)
+# Graph Report - Kernel-2026  (2026-11-29)
 
 ## Corpus Check
-- 111 files · ~41,386 words
+- 111 files · ~41,116 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 11 file(s) not represented in the graph (top: (none) 8, .example 1, .ttf 1)
 
 ## Summary
-- 417 nodes · 731 edges · 71 communities (13 shown, 58 thin omitted)
+- 417 nodes · 734 edges · 71 communities (13 shown, 58 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 10 edges (avg confidence: 0.89)
 - Token cost: 3,550 input · 1,700 output
 
 ## Graph Freshness
-- Built from commit: `d8b1ca5b`
+- Built from commit: `912d3aa3`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -43,23 +43,23 @@
 3. `react` - 29 edges
 4. `cn()` - 25 edges
 5. `compilerOptions` - 16 edges
-6. `KernelLogo()` - 12 edges
-7. `Button()` - 12 edges
+6. `Button()` - 14 edges
+7. `KernelLogo()` - 12 edges
 8. `HomePage()` - 10 edges
 9. `scrollToElement()` - 10 edges
-10. `ClubGallery()` - 9 edges
+10. `publicOnly()` - 9 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `CoreCommitteePage()` --calls--> `CommitteeShowcase()`  [EXTRACTED]
   app/core-committee/page.tsx → components/core-committee/committee-showcase.tsx
-- `EventsPage()` --calls--> `publicOnly()`  [EXTRACTED]
-  app/events/page.tsx → lib/content.ts
-- `GalleryPage()` --calls--> `ClubGallery()`  [EXTRACTED]
-  app/gallery/page.tsx → components/gallery/club-gallery.tsx
-- `NotFound()` --calls--> `KernelLogo()`  [EXTRACTED]
-  app/not-found.tsx → components/brand/logos.tsx
-- `HomePage()` --calls--> `EventsTimeline()`  [EXTRACTED]
-  app/page.tsx → components/home/events-timeline.tsx
+- `CommitteeShowcase()` --calls--> `cn()`  [EXTRACTED]
+  components/core-committee/committee-showcase.tsx → lib/utils.ts
+- `BladeProps` --references--> `EventItem`  [EXTRACTED]
+  components/events/accordion-stage.tsx → types/index.ts
+- `Blade()` --calls--> `cn()`  [EXTRACTED]
+  components/events/accordion-stage.tsx → lib/utils.ts
+- `MobileShowcaseProps` --references--> `EventItem`  [EXTRACTED]
+  components/events/accordion-stage.tsx → types/index.ts
 
 ## Import Cycles
 - None detected.
@@ -133,10 +133,10 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `Project Dependencies & Tooling` be split into smaller, more focused modules?**
   _Cohesion score 0.11378353376503238 - nodes in this community are weakly interconnected._
 - **Why does `react` connect `Project Dependencies & Tooling` to `layout.tsx`, `Root Layout & Global Styling`, `Brand Logos & Error Handling`, `Static Routes & Contact Handlers`, `club-gallery.tsx`, `Dynamic Event Page Slug Routing`, `events-timeline.tsx`, `accordion-stage.tsx`?**
-  _High betweenness centrality (0.094) - this node is a cross-community bridge._
+  _High betweenness centrality (0.093) - this node is a cross-community bridge._
 - **Should `layout.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.11463414634146342 - nodes in this community are weakly interconnected._
-- **Why does `registerGsap()` connect `Project Dependencies & Tooling` to `events-timeline.tsx`, `layout.tsx`, `club-gallery.tsx`, `accordion-stage.tsx`?**
-  _High betweenness centrality (0.025) - this node is a cross-community bridge._
+- **Why does `cn()` connect `events-timeline.tsx` to `layout.tsx`, `Brand Logos & Error Handling`, `club-gallery.tsx`, `accordion-stage.tsx`?**
+  _High betweenness centrality (0.026) - this node is a cross-community bridge._
 - **Should `Root Layout & Global Styling` be split into smaller, more focused modules?**
   _Cohesion score 0.05673758865248227 - nodes in this community are weakly interconnected._
