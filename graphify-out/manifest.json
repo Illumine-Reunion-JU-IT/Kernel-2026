@@ -624,8 +624,8 @@
     "semantic_hash": "e3c5ca2d777096dfee5caf7cace51bc6"
   },
   "components/events/accordion-stage.tsx": {
-    "mtime": 1795930613.8504252,
-    "seen": 1795930625.213495,
+    "mtime": 1796048326.8554027,
+    "seen": 1796048407.797942,
     "ast_hash": "25eec0643074a02477ca1d1166c0ff65",
     "semantic_hash": ""
   },
@@ -678,9 +678,9 @@
     "semantic_hash": "ac19f62058a1a4c57e6adeddb72033cd"
   },
   "design/event_thumbnail/hack_sangram.jpg.jpeg": {
-    "mtime": 1794668098.6115427,
-    "seen": 1794668292.967423,
-    "ast_hash": "d665a94de5c4367af46d935ccc775f0e",
+    "mtime": 1796048022.0697029,
+    "seen": 1796048407.7979898,
+    "ast_hash": "c8ffc80caf23c8a99f449339de0f1d86",
     "semantic_hash": ""
   },
   "design/event_thumbnail/hojoborolo.jpg.jpeg": {
@@ -708,9 +708,9 @@
     "semantic_hash": ""
   },
   "public/images/events/hack-sangram.jpg": {
-    "mtime": 1794668098.6065812,
-    "seen": 1794668292.9674408,
-    "ast_hash": "d665a94de5c4367af46d935ccc775f0e",
+    "mtime": 1796047993.8837645,
+    "seen": 1796048407.798028,
+    "ast_hash": "c8ffc80caf23c8a99f449339de0f1d86",
     "semantic_hash": ""
   },
   "public/images/events/hojohborolo.jpg": {
@@ -762,9 +762,9 @@
     "semantic_hash": ""
   },
   "components/event-orbital-stage.tsx": {
-    "mtime": 1795929348.9521368,
-    "seen": 1795930625.213495,
-    "ast_hash": "c23e3c601290c2b5450d59b52aa95ed1",
+    "mtime": 1796048357.2619975,
+    "seen": 1796048407.797941,
+    "ast_hash": "b43d86b443038825a372afb8a2a739bb",
     "semantic_hash": ""
   },
   "public/images/event_slug_design.jpeg": {

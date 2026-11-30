@@ -1131,7 +1131,7 @@ export function EventOrbitalStage({
                   transform: "translate(-50%, -50%)",
                   transformStyle: "preserve-3d",
                   width: "clamp(260px, 34vw, 345px)",
-                  aspectRatio: "4 / 5.4",
+                  aspectRatio: event.slug === "hack-sangram" ? "1 / 1" : "4 / 5.4",
                   zIndex: 20,
                   cursor: "pointer",
                   touchAction: "pan-y",
