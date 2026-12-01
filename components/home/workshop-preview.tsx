@@ -96,14 +96,14 @@ export function WorkshopPreview() {
 
         gsap.fromTo(
           "[data-ws-panel]",
-          { y: 40, opacity: 0 },
+          { y: 36, opacity: 0 },
           {
             y: 0,
             opacity: 1,
             duration: 0.75,
-            stagger: 0.12,
+            stagger: 0.1,
             ease: "power3.out",
-            scrollTrigger: { trigger: el, start: "top 75%", once: true },
+            scrollTrigger: { trigger: el, start: "top 78%", once: true },
           }
         );
       }
@@ -155,12 +155,12 @@ export function WorkshopPreview() {
           </p>
         </div>
 
-        {/* 12-column asymmetric poster layout */}
-        <div className="mt-14 grid grid-cols-1 gap-6 lg:grid-cols-12">
-          {/* Left 7 cols: Hero Workshop Dossier */}
+        {/* 12-column balanced showcase */}
+        <div className="mt-14 grid grid-cols-1 items-stretch gap-6 lg:grid-cols-12">
+          {/* Left 7 cols: Full Workshop Dossier */}
           <div
             data-ws-panel
-            className="group relative flex flex-col justify-between overflow-hidden border border-sand/20 bg-forest/90 p-7 sm:p-10 shard-a lg:col-span-7"
+            className="group relative flex flex-col justify-between overflow-hidden border border-sand/20 bg-forest/90 p-7 sm:p-9 shard-a lg:col-span-7"
           >
             {/* Subtle grid lines inside dossier */}
             <div
@@ -174,7 +174,7 @@ export function WorkshopPreview() {
             />
 
             {/* Top status strip */}
-            <div className="relative flex flex-wrap items-center justify-between gap-4 border-b border-sand/15 pb-5">
+            <div className="relative flex flex-wrap items-center justify-between gap-4 border-b border-sand/15 pb-4">
               <div className="flex items-center gap-3">
                 <span className="inline-flex items-center gap-2 bg-signal px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-[0.2em] text-void">
                   <span
@@ -195,36 +195,28 @@ export function WorkshopPreview() {
               </span>
             </div>
 
-            {/* React Kolkata Banner + Title */}
-            <div className="relative my-7 sm:my-9">
-              <div className="relative mb-6 h-24 w-full overflow-hidden border border-sand/15 bg-black sm:h-28">
-                <Image
-                  src="/images/workshop/react-kolkata.jpg"
-                  alt="React Kolkata official logo"
-                  fill
-                  className="object-contain p-3 sm:p-4"
-                  sizes="(max-width: 1024px) 90vw, 45vw"
-                />
+            {/* Main content */}
+            <div className="relative my-6 space-y-6">
+              <div>
+                <p className="font-mono text-xs uppercase tracking-[0.22em] text-signal">
+                  /// Featured Session
+                </p>
+                <h3 className="display mt-2 text-[clamp(1.9rem,3.8vw,3.1rem)] text-sand">
+                  React Kolkata <span className="outline-text">× JU</span>
+                </h3>
+                <p className="mt-3 max-w-xl text-sm leading-relaxed text-sand-dim sm:text-base">
+                  Join developers, students, and founders for a high-energy
+                  morning of React engineering, AI workflows, and community
+                  building at Jadavpur University&apos;s Salt Lake Campus.
+                </p>
               </div>
 
-              <p className="font-mono text-xs uppercase tracking-[0.22em] text-signal">
-                /// Featured Session
-              </p>
-              <h3 className="display mt-2 text-[clamp(1.9rem,4vw,3.3rem)] text-sand">
-                React Kolkata <span className="outline-text">× JU</span>
-              </h3>
-              <p className="mt-4 max-w-xl text-sm leading-relaxed text-sand-dim sm:text-base">
-                Join developers, students, and founders for a high-energy morning
-                of React engineering, AI workflows, and community building at
-                Jadavpur University&apos;s Salt Lake Campus.
-              </p>
-
-              {/* Spec readout table */}
-              <dl className="mt-7 grid grid-cols-1 gap-px border border-sand/15 bg-sand/15 sm:grid-cols-2">
+              {/* 2x2 Spec readout table */}
+              <dl className="grid grid-cols-1 gap-px border border-sand/15 bg-sand/15 sm:grid-cols-2">
                 {WORKSHOP_SPECS.map((spec) => (
                   <div
                     key={spec.label}
-                    className="bg-void/90 px-4 py-3.5 transition-colors group-hover:bg-void"
+                    className="bg-void/90 px-4 py-3 transition-colors group-hover:bg-void"
                   >
                     <dt className="font-mono text-[10px] uppercase tracking-[0.2em] text-sand-dim/70">
                       {spec.label}
@@ -235,10 +227,37 @@ export function WorkshopPreview() {
                   </div>
                 ))}
               </dl>
+
+              {/* What You'll Get */}
+              <div className="border-t border-sand/15 pt-5">
+                <p className="font-mono text-xs uppercase tracking-[0.2em] text-sand-dim">
+                  <span className="slashes" />
+                  What You&apos;ll Get
+                </p>
+                <ul className="mt-4 divide-y divide-sand/10">
+                  {WORKSHOP_HIGHLIGHTS.map((item) => (
+                    <li key={item.num} className="py-3 first:pt-0 last:pb-0">
+                      <div className="flex items-start gap-4">
+                        <span className="condensed text-xl leading-none text-signal">
+                          {item.num}
+                        </span>
+                        <div>
+                          <h4 className="font-mono text-xs font-bold uppercase tracking-wider text-sand">
+                            {item.title}
+                          </h4>
+                          <p className="mt-0.5 text-xs leading-relaxed text-sand-dim">
+                            {item.detail}
+                          </p>
+                        </div>
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
 
             {/* Bottom hosts bar + signature corner triangle */}
-            <div className="relative flex flex-wrap items-center justify-between gap-3 border-t border-sand/15 pt-5 pr-10">
+            <div className="relative border-t border-sand/15 pt-4 pr-10">
               <span className="font-mono text-[11px] uppercase tracking-wider text-sand-dim">
                 Hosted by: {HOSTS.join(" · ")}
               </span>
@@ -250,77 +269,105 @@ export function WorkshopPreview() {
             />
           </div>
 
-          {/* Right 5 cols: Stacked Tactical Modules */}
-          <div className="flex flex-col justify-between gap-6 lg:col-span-5">
-            {/* Module 1: What You'll Get */}
+          {/* Right 5 cols: Partner Visual + Mandatory Dual Registration (flush height, no awkward gap) */}
+          <div className="flex flex-col gap-6 lg:col-span-5">
+            {/* Card 1: React Kolkata Studio Visual */}
             <div
               data-ws-panel
-              className="border border-sand/20 bg-forest/75 p-6 sm:p-7"
+              className="relative overflow-hidden border border-sand/20 bg-black p-6 sm:p-8"
             >
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-sand-dim">
-                <span className="slashes" />
-                What You&apos;ll Get
-              </p>
-              <ul className="mt-5 divide-y divide-sand/10">
-                {WORKSHOP_HIGHLIGHTS.map((item) => (
-                  <li key={item.num} className="py-4 first:pt-0 last:pb-0">
-                    <div className="flex items-start gap-4">
-                      <span className="condensed text-2xl leading-none text-signal">
-                        {item.num}
-                      </span>
-                      <div>
-                        <h4 className="font-mono text-xs font-bold uppercase tracking-wider text-sand">
-                          {item.title}
-                        </h4>
-                        <p className="mt-1 text-xs leading-relaxed text-sand-dim">
-                          {item.detail}
-                        </p>
-                      </div>
-                    </div>
-                  </li>
-                ))}
-              </ul>
+              {/* Corner ticks */}
+              <span
+                aria-hidden
+                className="pointer-events-none absolute left-3 top-3 font-mono text-xs text-sand/30"
+              >
+                +
+              </span>
+              <span
+                aria-hidden
+                className="pointer-events-none absolute right-3 top-3 font-mono text-xs text-signal/60"
+              >
+                +
+              </span>
+
+              <div className="flex items-center justify-between border-b border-white/10 pb-3 font-mono text-[10px] uppercase tracking-[0.2em] text-sand-dim">
+                <span>/// Community Partner</span>
+                <span className="text-signal">19 DEC · 10 AM</span>
+              </div>
+
+              <div className="relative my-5 aspect-[16/7] w-full">
+                <Image
+                  src="/images/workshop/react-kolkata.jpg"
+                  alt="React Kolkata official logo"
+                  fill
+                  className="object-contain"
+                  sizes="(max-width: 1024px) 90vw, 38vw"
+                />
+              </div>
+
+              <div className="flex items-center justify-between border-t border-white/10 pt-3 font-mono text-[10px] uppercase tracking-widest text-sand/60">
+                <span>React Kolkata</span>
+                <span>JU Salt Lake Campus</span>
+              </div>
             </div>
 
-            {/* Module 2: Mandatory Dual Registration */}
+            {/* Card 2: Mandatory Dual Registration (stretches cleanly to match left column) */}
             <div
               data-ws-panel
-              className="relative border border-signal/50 bg-forest/85 p-6 sm:p-7"
+              className="relative flex flex-1 flex-col justify-between border border-signal/50 bg-forest/90 p-6 sm:p-8"
             >
-              <div className="flex items-center justify-between gap-3">
-                <p className="font-mono text-xs uppercase tracking-[0.2em] text-sand">
-                  <span className="slashes" />
-                  Mandatory Registration
+              <div>
+                <div className="flex items-center justify-between gap-3 border-b border-sand/15 pb-4">
+                  <p className="font-mono text-xs uppercase tracking-[0.2em] text-sand">
+                    <span className="slashes" />
+                    Registration
+                  </p>
+                  <span className="bg-signal px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-widest text-void">
+                    Both Mandatory
+                  </span>
+                </div>
+
+                <p className="mt-4 text-sm leading-relaxed text-sand-dim">
+                  To confirm your seat for the{" "}
+                  <span className="font-semibold text-sand">
+                    React Kolkata × JU
+                  </span>{" "}
+                  workshop, you must complete{" "}
+                  <span className="font-semibold text-sand">
+                    both Luma RSVP and the Google Form
+                  </span>
+                  .
                 </p>
-                <span className="bg-signal px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-widest text-void">
-                  Both Required
-                </span>
+
+                <div className="mt-5 space-y-2.5 border-l-2 border-signal/60 pl-4 font-mono text-xs text-sand-dim">
+                  <p>
+                    <span className="font-bold text-sand">STEP 01:</span> RSVP on
+                    the official Luma event page
+                  </p>
+                  <p>
+                    <span className="font-bold text-sand">STEP 02:</span> Submit
+                    your attendee details via Google Form
+                  </p>
+                </div>
               </div>
-              <p className="mt-3 text-xs leading-relaxed text-sand-dim">
-                To confirm your seat for the React Kolkata × JU workshop, you
-                must complete{" "}
-                <span className="font-semibold text-sand">
-                  both Luma RSVP and the Google Form
-                </span>
-                .
-              </p>
-              <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+
+              <div className="mt-7 flex flex-col gap-3">
                 <a
                   href={LUMA_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="kbtn kbtn-primary flex-1 justify-center"
+                  className="kbtn kbtn-primary w-full justify-between"
                 >
-                  <span className="kbtn-label">01. Luma RSVP</span>
+                  <span className="kbtn-label">01. Register on Luma</span>
                   <span aria-hidden>↗</span>
                 </a>
                 <a
                   href={GFORM_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="kbtn kbtn-secondary flex-1 justify-center"
+                  className="kbtn kbtn-secondary w-full justify-between"
                 >
-                  <span className="kbtn-label">02. Google Form</span>
+                  <span className="kbtn-label">02. Fill Google Form</span>
                   <span aria-hidden>↗</span>
                 </a>
               </div>
