@@ -36,15 +36,6 @@ const WORKSHOP_SPECS = [
   { label: "Format", value: "Offline Meetup & Workshop" },
 ];
 
-const HOSTS = [
-  "React Kolkata",
-  "Arindam Majumder",
-  "Sulagna",
-  "Himadri Mandal",
-  "Arpan Kumar Dandapat",
-  "Saptarshi Sau",
-];
-
 export function WorkshopPreview() {
   const root = useRef<HTMLElement>(null);
 
@@ -296,10 +287,10 @@ export function WorkshopPreview() {
               </div>
             </div>
 
-            {/* Bottom hosts bar + signature corner triangle */}
+            {/* Bottom bar + signature corner triangle */}
             <div className="relative border-t border-sand/15 pt-4 pr-10">
               <span className="font-mono text-[11px] uppercase tracking-wider text-sand-dim">
-                Hosted by: {HOSTS.join(" · ")}
+                KERNEL 1.0 × React Kolkata · Community Meetup
               </span>
             </div>
 
