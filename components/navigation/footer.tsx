@@ -164,7 +164,7 @@ export function Footer() {
                 <address className="not-italic text-xs text-sand-dim leading-relaxed font-mono">
                   Department of IT,<br />
                   Jadavpur University<br />
-                  Salt Lake Campus, Block LB,<br />
+                  Salt Lake Campus,<br />
                   Sector III, Kolkata - 700106
                 </address>
               </div>

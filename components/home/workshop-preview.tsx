@@ -32,7 +32,7 @@ const WORKSHOP_HIGHLIGHTS = [
 const WORKSHOP_SPECS = [
   { label: "Date", value: "19th Dec 2026" },
   { label: "Time", value: "10:00 AM – 12:00 Noon IST" },
-  { label: "Venue", value: "JU Salt Lake Campus (LB Block)" },
+  { label: "Venue", value: "JU Salt Lake Campus" },
   { label: "Format", value: "Offline Meetup & Workshop" },
 ];
 
@@ -155,12 +155,52 @@ export function WorkshopPreview() {
           </p>
         </div>
 
-        {/* 12-column balanced showcase */}
-        <div className="mt-14 grid grid-cols-1 items-stretch gap-6 lg:grid-cols-12">
-          {/* Left 7 cols: Full Workshop Dossier */}
+        {/* 12-column balanced showcase (React Kolkata logo first on mobile, top-right on desktop) */}
+        <div className="mt-14 grid grid-cols-1 items-stretch gap-6 lg:grid-cols-12 lg:grid-rows-[auto_1fr]">
+          {/* Card 1 (1st on mobile, top-right on desktop): React Kolkata Studio Visual */}
           <div
             data-ws-panel
-            className="group relative flex flex-col justify-between overflow-hidden border border-sand/20 bg-forest/90 p-7 sm:p-9 shard-a lg:col-span-7"
+            className="relative overflow-hidden border border-sand/20 bg-black p-6 sm:p-8 lg:col-start-8 lg:col-span-5 lg:row-start-1"
+          >
+            {/* Corner ticks */}
+            <span
+              aria-hidden
+              className="pointer-events-none absolute left-3 top-3 font-mono text-xs text-sand/30"
+            >
+              +
+            </span>
+            <span
+              aria-hidden
+              className="pointer-events-none absolute right-3 top-3 font-mono text-xs text-signal/60"
+            >
+              +
+            </span>
+
+            <div className="flex items-center justify-between border-b border-white/10 pb-3 font-mono text-[10px] uppercase tracking-[0.2em] text-sand-dim">
+              <span>/// Community Partner</span>
+              <span className="text-signal">19 DEC · 10 AM</span>
+            </div>
+
+            <div className="relative my-5 aspect-[16/7] w-full">
+              <Image
+                src="/images/workshop/react-kolkata.jpg"
+                alt="React Kolkata official logo"
+                fill
+                className="object-contain"
+                sizes="(max-width: 1024px) 90vw, 38vw"
+              />
+            </div>
+
+            <div className="flex items-center justify-between border-t border-white/10 pt-3 font-mono text-[10px] uppercase tracking-widest text-sand/60">
+              <span>React Kolkata</span>
+              <span>JU Salt Lake Campus</span>
+            </div>
+          </div>
+
+          {/* Left 7 cols on desktop (2nd on mobile): Full Workshop Dossier */}
+          <div
+            data-ws-panel
+            className="group relative flex flex-col justify-between overflow-hidden border border-sand/20 bg-forest/90 p-7 sm:p-9 shard-a lg:col-start-1 lg:col-span-7 lg:row-start-1 lg:row-span-2"
           >
             {/* Subtle grid lines inside dossier */}
             <div
@@ -269,108 +309,65 @@ export function WorkshopPreview() {
             />
           </div>
 
-          {/* Right 5 cols: Partner Visual + Mandatory Dual Registration (flush height, no awkward gap) */}
-          <div className="flex flex-col gap-6 lg:col-span-5">
-            {/* Card 1: React Kolkata Studio Visual */}
-            <div
-              data-ws-panel
-              className="relative overflow-hidden border border-sand/20 bg-black p-6 sm:p-8"
-            >
-              {/* Corner ticks */}
-              <span
-                aria-hidden
-                className="pointer-events-none absolute left-3 top-3 font-mono text-xs text-sand/30"
-              >
-                +
-              </span>
-              <span
-                aria-hidden
-                className="pointer-events-none absolute right-3 top-3 font-mono text-xs text-signal/60"
-              >
-                +
-              </span>
-
-              <div className="flex items-center justify-between border-b border-white/10 pb-3 font-mono text-[10px] uppercase tracking-[0.2em] text-sand-dim">
-                <span>/// Community Partner</span>
-                <span className="text-signal">19 DEC · 10 AM</span>
+          {/* Card 2 (3rd on mobile, bottom-right on desktop): Mandatory Dual Registration */}
+          <div
+            data-ws-panel
+            className="relative flex flex-col justify-between border border-signal/50 bg-forest/90 p-6 sm:p-8 lg:col-start-8 lg:col-span-5 lg:row-start-2"
+          >
+            <div>
+              <div className="flex items-center justify-between gap-3 border-b border-sand/15 pb-4">
+                <p className="font-mono text-xs uppercase tracking-[0.2em] text-sand">
+                  <span className="slashes" />
+                  Registration
+                </p>
+                <span className="bg-signal px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-widest text-void">
+                  Both Mandatory
+                </span>
               </div>
 
-              <div className="relative my-5 aspect-[16/7] w-full">
-                <Image
-                  src="/images/workshop/react-kolkata.jpg"
-                  alt="React Kolkata official logo"
-                  fill
-                  className="object-contain"
-                  sizes="(max-width: 1024px) 90vw, 38vw"
-                />
-              </div>
+              <p className="mt-4 text-sm leading-relaxed text-sand-dim">
+                To confirm your seat for the{" "}
+                <span className="font-semibold text-sand">
+                  React Kolkata × JU
+                </span>{" "}
+                workshop, you must complete{" "}
+                <span className="font-semibold text-sand">
+                  both Luma RSVP and the Google Form
+                </span>
+                .
+              </p>
 
-              <div className="flex items-center justify-between border-t border-white/10 pt-3 font-mono text-[10px] uppercase tracking-widest text-sand/60">
-                <span>React Kolkata</span>
-                <span>JU Salt Lake Campus</span>
+              <div className="mt-5 space-y-2.5 border-l-2 border-signal/60 pl-4 font-mono text-xs text-sand-dim">
+                <p>
+                  <span className="font-bold text-sand">STEP 01:</span> RSVP on
+                  the official Luma event page
+                </p>
+                <p>
+                  <span className="font-bold text-sand">STEP 02:</span> Submit
+                  your attendee details via Google Form
+                </p>
               </div>
             </div>
 
-            {/* Card 2: Mandatory Dual Registration (stretches cleanly to match left column) */}
-            <div
-              data-ws-panel
-              className="relative flex flex-1 flex-col justify-between border border-signal/50 bg-forest/90 p-6 sm:p-8"
-            >
-              <div>
-                <div className="flex items-center justify-between gap-3 border-b border-sand/15 pb-4">
-                  <p className="font-mono text-xs uppercase tracking-[0.2em] text-sand">
-                    <span className="slashes" />
-                    Registration
-                  </p>
-                  <span className="bg-signal px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-widest text-void">
-                    Both Mandatory
-                  </span>
-                </div>
-
-                <p className="mt-4 text-sm leading-relaxed text-sand-dim">
-                  To confirm your seat for the{" "}
-                  <span className="font-semibold text-sand">
-                    React Kolkata × JU
-                  </span>{" "}
-                  workshop, you must complete{" "}
-                  <span className="font-semibold text-sand">
-                    both Luma RSVP and the Google Form
-                  </span>
-                  .
-                </p>
-
-                <div className="mt-5 space-y-2.5 border-l-2 border-signal/60 pl-4 font-mono text-xs text-sand-dim">
-                  <p>
-                    <span className="font-bold text-sand">STEP 01:</span> RSVP on
-                    the official Luma event page
-                  </p>
-                  <p>
-                    <span className="font-bold text-sand">STEP 02:</span> Submit
-                    your attendee details via Google Form
-                  </p>
-                </div>
-              </div>
-
-              <div className="mt-7 flex flex-col gap-3">
-                <a
-                  href={LUMA_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="kbtn kbtn-primary w-full justify-between"
-                >
-                  <span className="kbtn-label">01. Register on Luma</span>
-                  <span aria-hidden>↗</span>
-                </a>
-                <a
-                  href={GFORM_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="kbtn kbtn-secondary w-full justify-between"
-                >
-                  <span className="kbtn-label">02. Fill Google Form</span>
-                  <span aria-hidden>↗</span>
-                </a>
-              </div>
+            <div className="mt-7 flex flex-col gap-3">
+              <a
+                href={LUMA_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="kbtn kbtn-primary w-full justify-between"
+              >
+                <span className="kbtn-label">01. Register on Luma</span>
+                <span aria-hidden>↗</span>
+              </a>
+              <a
+                href={GFORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="kbtn kbtn-secondary w-full justify-between"
+              >
+                <span className="kbtn-label">02. Fill Google Form</span>
+                <span aria-hidden>↗</span>
+              </a>
             </div>
           </div>
         </div>
