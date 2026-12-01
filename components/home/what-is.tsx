@@ -3,7 +3,7 @@ import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 import { gsap, registerGsap } from "@/lib/gsap";
 import { siteContent } from "@/lib/content";
-import { Button } from "@/components/ui/button";
+import { scrollToElement } from "@/lib/scroll";
 
 const KernelCore = dynamic(() => import("@/components/effects/kernel-core").then((m) => m.KernelCore), { ssr: false });
 
@@ -214,9 +214,16 @@ export function WhatIs() {
               {LAYERS.map((l) => (<span key={l.k} data-pbar className="h-1 w-12 origin-left bg-sand/30 md:w-16" />))}
             </div>
             <div className="mt-8 hidden md:block">
-              <Button href="/about" variant="secondary">
-                About KERNEL
-              </Button>
+              <button
+                type="button"
+                onClick={() => {
+                  const target = document.getElementById("what-is");
+                  if (target) scrollToElement(target, 72, 1.2);
+                }}
+                className="kbtn kbtn-secondary cursor-pointer"
+              >
+                <span className="kbtn-label">About KERNEL</span>
+              </button>
             </div>
           </div>
         </div>
@@ -238,9 +245,16 @@ export function WhatIs() {
         ))}
       </dl>
       <div className="container pb-section md:hidden">
-        <Button href="/about" variant="secondary">
-          About KERNEL
-        </Button>
+        <button
+          type="button"
+          onClick={() => {
+            const target = document.getElementById("what-is");
+            if (target) scrollToElement(target, 72, 1.2);
+          }}
+          className="kbtn kbtn-secondary cursor-pointer"
+        >
+          <span className="kbtn-label">About KERNEL</span>
+        </button>
       </div>
     </section>
   );
