@@ -77,35 +77,26 @@ export function WhatIs() {
         data-slab
         className="relative -mt-px overflow-hidden bg-signal pt-16 pb-[max(7rem,12vw)] text-void [clip-path:polygon(0_0,100%_0,100%_100%,0_calc(100%-6vw))] md:pt-24"
       >
-        <div className="container relative">
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
-            <div className="lg:col-span-7">
-              <p className="mb-4 font-mono text-xs font-bold uppercase tracking-[0.22em] text-void/75">
-                /// Overview
-              </p>
-              <h2
-                id="what-title"
-                className="display text-[clamp(2.8rem,7vw,6rem)] leading-[0.86]"
-              >
-                <span data-w1 className="block">
-                  What is
-                </span>
-                <span data-w2 className="block">
-                  Kernel?
-                </span>
-              </h2>
-            </div>
-            <div
-              data-slab-copy
-              className="border-l-2 border-void/40 pl-5 lg:col-span-5 lg:pb-1"
-            >
-              <p className="text-base font-semibold leading-snug md:text-xl">
-                The annual college event of Jadavpur University. A convergence
-                of ideas, innovation, competition and culture, run by the
-                Department of Information Technology.
-              </p>
-            </div>
-          </div>
+        <div className="container relative mx-auto max-w-4xl text-center">
+          <h2
+            id="what-title"
+            className="display text-[clamp(2.8rem,7.5vw,6.2rem)] leading-[0.86]"
+          >
+            <span data-w1 className="block">
+              What is
+            </span>
+            <span data-w2 className="block">
+              Kernel?
+            </span>
+          </h2>
+          <p
+            data-slab-copy
+            className="mx-auto mt-6 max-w-2xl text-base font-semibold leading-snug md:text-2xl"
+          >
+            The annual college event of Jadavpur University. A convergence of
+            ideas, innovation, competition and culture, run by the Department of
+            Information Technology.
+          </p>
         </div>
       </div>
 
