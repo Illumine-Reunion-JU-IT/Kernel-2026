@@ -73,29 +73,14 @@ export function WhatIs() {
   return (
     <section ref={root} id="what-is" aria-labelledby="what-title">
       {/* Continues straight from the red flood that ends the hero */}
-      <div
-        data-slab
-        className="relative -mt-px overflow-hidden bg-signal pt-16 pb-[max(7rem,12vw)] text-void [clip-path:polygon(0_0,100%_0,100%_100%,0_calc(100%-6vw))] md:pt-24"
-      >
-        <div className="container relative mx-auto max-w-4xl text-center">
-          <h2
-            id="what-title"
-            className="display text-[clamp(2.8rem,7.5vw,6.2rem)] leading-[0.86]"
-          >
-            <span data-w1 className="block">
-              What is
-            </span>
-            <span data-w2 className="block">
-              Kernel?
-            </span>
+      <div data-slab className="relative -mt-px overflow-hidden bg-signal pb-[max(4.9rem,9.8vw)] pt-14 text-void [clip-path:polygon(0_0,100%_0,100%_100%,0_calc(100%-6vw))] md:pt-20">
+        <div className="container relative">
+          <h2 id="what-title" className="display text-[clamp(2.4rem,10.5vw,9.1rem)] leading-[0.82]">
+            <span data-w1 className="block">What is</span>
+            <span data-w2 className="block pl-[5.6vw] md:pl-[12.6vw]">Kernel?</span>
           </h2>
-          <p
-            data-slab-copy
-            className="mx-auto mt-6 max-w-2xl text-base font-semibold leading-snug md:text-2xl"
-          >
-            The annual college event of Jadavpur University. A convergence of
-            ideas, innovation, competition and culture, run by the Department of
-            Information Technology.
+          <p data-slab-copy className="mt-7 max-w-xl text-base font-semibold leading-snug md:text-2xl">
+            The annual college event of Jadavpur University. A convergence of ideas, innovation, competition and culture, run by the Department of Information Technology.
           </p>
         </div>
       </div>
@@ -206,7 +191,7 @@ export function WhatIs() {
             </svg>
           </div>
 
-          <div className="flex flex-col justify-center pb-8 md:pb-0">
+          <div className="pb-14 md:pb-0">
             <p className="mono-label mb-4 text-sand"><span className="slashes" />Four layers around the core</p>
             <div className="relative min-h-[15rem] md:min-h-[17rem]">
               {LAYERS.map((l, i) => (
