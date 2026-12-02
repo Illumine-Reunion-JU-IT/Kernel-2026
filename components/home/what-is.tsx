@@ -73,8 +73,7 @@ export function WhatIs() {
   return (
     <section ref={root} id="what-is" aria-labelledby="what-title">
       {/* Continues straight from the red flood that ends the hero */}
-      <div data-slab className="relative overflow-hidden bg-signal pb-[max(4.9rem,9.8vw)] pt-14 text-void [clip-path:polygon(0_0,100%_0,100%_100%,0_calc(100%-6vw))] md:pt-20">
-        <div aria-hidden className="absolute inset-y-0 right-[8%] w-[2px] bg-void/25" />
+      <div data-slab className="relative -mt-px overflow-hidden bg-signal pb-[max(4.9rem,9.8vw)] pt-14 text-void [clip-path:polygon(0_0,100%_0,100%_100%,0_calc(100%-6vw))] md:pt-20">
         <div className="container relative">
           <h2 id="what-title" className="display text-[clamp(2.4rem,10.5vw,9.1rem)] leading-[0.82]">
             <span data-w1 className="block">What is</span>
@@ -105,13 +104,6 @@ export function WhatIs() {
                   </feMerge>
                 </filter>
               </defs>
-              {/* Subtle radar crosshairs */}
-              <g stroke="rgba(233,223,197,0.08)" strokeWidth="1" strokeDasharray="2 6">
-                <line x1="200" y1="6" x2="200" y2="112" />
-                <line x1="200" y1="288" x2="200" y2="394" />
-                <line x1="6" y1="200" x2="112" y2="200" />
-                <line x1="288" y1="200" x2="394" y2="200" />
-              </g>
               {RADII.map((r, i) => {
                 const isActive = activeLayer === i;
                 return (
