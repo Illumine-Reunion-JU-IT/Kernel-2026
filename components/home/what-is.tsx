@@ -73,15 +73,39 @@ export function WhatIs() {
   return (
     <section ref={root} id="what-is" aria-labelledby="what-title">
       {/* Continues straight from the red flood that ends the hero */}
-      <div data-slab className="relative -mt-px overflow-hidden bg-signal pb-[max(4rem,7vw)] pt-10 text-void [clip-path:polygon(0_0,100%_0,100%_100%,0_calc(100%-6vw))] md:pt-14">
+      <div
+        data-slab
+        className="relative -mt-px overflow-hidden bg-signal pt-16 pb-[max(7rem,12vw)] text-void [clip-path:polygon(0_0,100%_0,100%_100%,0_calc(100%-6vw))] md:pt-24"
+      >
         <div className="container relative">
-          <h2 id="what-title" className="display text-[clamp(2.4rem,6.5vw,5.2rem)] leading-[0.88]">
-            <span data-w1 className="block">What is</span>
-            <span data-w2 className="block">Kernel?</span>
-          </h2>
-          <p data-slab-copy className="mt-5 max-w-2xl text-base font-semibold leading-snug md:text-2xl">
-            The annual college event of Jadavpur University. A convergence of ideas, innovation, competition and culture, run by the Department of Information Technology.
-          </p>
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
+            <div className="lg:col-span-7">
+              <p className="mb-4 font-mono text-xs font-bold uppercase tracking-[0.22em] text-void/75">
+                /// Overview
+              </p>
+              <h2
+                id="what-title"
+                className="display text-[clamp(2.8rem,7vw,6rem)] leading-[0.86]"
+              >
+                <span data-w1 className="block">
+                  What is
+                </span>
+                <span data-w2 className="block">
+                  Kernel?
+                </span>
+              </h2>
+            </div>
+            <div
+              data-slab-copy
+              className="border-l-2 border-void/40 pl-5 lg:col-span-5 lg:pb-1"
+            >
+              <p className="text-base font-semibold leading-snug md:text-xl">
+                The annual college event of Jadavpur University. A convergence
+                of ideas, innovation, competition and culture, run by the
+                Department of Information Technology.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
 
