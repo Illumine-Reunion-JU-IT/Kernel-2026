@@ -6,7 +6,6 @@ import { gsap, registerGsap } from "@/lib/gsap";
 import { CROPS, cropStyle } from "@/lib/poster";
 
 const LUMA_URL = "https://luma.com/yfyotcbg";
-const GFORM_URL = "https://forms.gle/Np2YvRYaWeqBodT3A";
 
 const WORKSHOP_HIGHLIGHTS = [
   {
@@ -34,6 +33,15 @@ const WORKSHOP_SPECS = [
   { label: "Time", value: "10:00 AM – 12:00 Noon IST" },
   { label: "Venue", value: "JU Salt Lake Campus" },
   { label: "Format", value: "Offline Meetup & Workshop" },
+];
+
+const HOSTS = [
+  "React Kolkata",
+  "Arindam Majumder",
+  "Sulagna",
+  "Himadri Mandal",
+  "Arpan Kumar Dandapat",
+  "Saptarshi Sau",
 ];
 
 export function WorkshopPreview() {
@@ -287,10 +295,10 @@ export function WorkshopPreview() {
               </div>
             </div>
 
-            {/* Bottom bar + signature corner triangle */}
+            {/* Bottom hosts bar + signature corner triangle */}
             <div className="relative border-t border-sand/15 pt-4 pr-10">
               <span className="font-mono text-[11px] uppercase tracking-wider text-sand-dim">
-                KERNEL 1.0 × React Kolkata · Community Meetup
+                Hosted by: {HOSTS.join(" · ")}
               </span>
             </div>
 
@@ -300,7 +308,7 @@ export function WorkshopPreview() {
             />
           </div>
 
-          {/* Card 2 (3rd on mobile, bottom-right on desktop): Mandatory Dual Registration */}
+          {/* Card 2 (3rd on mobile, bottom-right on desktop): Free Registration on Luma */}
           <div
             data-ws-panel
             className="relative flex flex-col justify-between border border-signal/50 bg-forest/90 p-6 sm:p-8 lg:col-start-8 lg:col-span-5 lg:row-start-2"
@@ -311,52 +319,43 @@ export function WorkshopPreview() {
                   <span className="slashes" />
                   Registration
                 </p>
-                <span className="bg-signal px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-widest text-void">
-                  Both Mandatory
+                <span className="bg-signal px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-widest text-void">
+                  Free Registration
                 </span>
               </div>
 
               <p className="mt-4 text-sm leading-relaxed text-sand-dim">
-                To confirm your seat for the{" "}
+                <span className="font-semibold text-sand">
+                  Free Registration
+                </span>{" "}
+                is now open for the{" "}
                 <span className="font-semibold text-sand">
                   React Kolkata × JU
                 </span>{" "}
-                workshop, you must complete{" "}
-                <span className="font-semibold text-sand">
-                  both Luma RSVP and the Google Form
-                </span>
-                .
+                workshop. Reserve your seat on the official Luma event page.
               </p>
 
               <div className="mt-5 space-y-2.5 border-l-2 border-signal/60 pl-4 font-mono text-xs text-sand-dim">
                 <p>
-                  <span className="font-bold text-sand">STEP 01:</span> RSVP on
-                  the official Luma event page
+                  <span className="font-bold text-sand">ENTRY:</span>{" "}
+                  <span className="text-signal font-bold">Free</span> · Open to
+                  students &amp; developers
                 </p>
                 <p>
-                  <span className="font-bold text-sand">STEP 02:</span> Submit
-                  your attendee details via Google Form
+                  <span className="font-bold text-sand">PASS:</span> Instant
+                  confirmation via Luma RSVP
                 </p>
               </div>
             </div>
 
-            <div className="mt-7 flex flex-col gap-3">
+            <div className="mt-7">
               <a
                 href={LUMA_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="kbtn kbtn-primary w-full justify-between"
               >
-                <span className="kbtn-label">01. Register on Luma</span>
-                <span aria-hidden>↗</span>
-              </a>
-              <a
-                href={GFORM_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="kbtn kbtn-secondary w-full justify-between"
-              >
-                <span className="kbtn-label">02. Fill Google Form</span>
+                <span className="kbtn-label">Register on Luma</span>
                 <span aria-hidden>↗</span>
               </a>
             </div>
