@@ -312,11 +312,11 @@ export function SponsorsPreview() {
           <div className="mt-14">
             <div className="mb-4 flex items-center gap-4">
               <span className="font-mono text-[11px] font-bold uppercase tracking-[0.25em] text-sand-dim">
-                {"/// Official & Media Partners"}
+                {"/// Official, Domain & Media Partners"}
               </span>
               <span className="h-px flex-1 bg-sand/15" />
             </div>
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {partners.map((s, idx) => (
                 <TierCard
                   key={s.id}

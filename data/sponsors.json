@@ -58,5 +58,17 @@
     "url": "https://unstop.com",
     "isPlaceholder": false,
     "organiserNote": "Official Partner - Unstop. Official."
+  },
+  {
+    "id": "sponsor-xyz",
+    "name": ".xyz",
+    "tier": "partner",
+    "category": "Domain Partner",
+    "tagline": "Official Domain Partner",
+    "logoPath": "/images/sponsors/xyz-logo-color.png",
+    "logoAlt": ".xyz Domain Partner logo",
+    "url": "https://gen.xyz",
+    "isPlaceholder": false,
+    "organiserNote": "Domain Partner - .xyz. Official."
   }
 ]
