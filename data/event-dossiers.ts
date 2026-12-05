@@ -30,6 +30,7 @@ export interface EventDossier {
   mode: string;
   teamSize: string;
   prizePool: string;
+  highlightLabel?: string;
   brochureUrl?: string;
   timeline: TimelineDetail;
   overviewSummary: RuleItem[];
@@ -312,6 +313,40 @@ export const EVENT_DOSSIERS: Record<string, EventDossier> = {
         points: [
           { prefix: "Top finalists battle in a ", highlight: "Best-of-3 10-over showdown", suffix: " to determine the champion." },
           { prefix: "The victor claims the lion's share of the ", highlight: "₹10,000 prize pool", suffix: "." },
+        ],
+      },
+    ],
+    contacts: [
+      { name: "Organizing Committee", phone: "+91 8276991374" },
+    ],
+  },
+  "experience-zone": {
+    edition: "KERNEL '26",
+    categoryBadge: "GAMING",
+    lastRegistrationDate: "ONSITE",
+    mode: "Onsite (Console & Arcade)",
+    teamSize: "Open Arena",
+    prizePool: "19–20 DEC",
+    highlightLabel: "EVENT DATES",
+    timeline: {
+      date: "19–20 Dec 2026",
+      venue: "Jadavpur University, Salt Lake Campus",
+    },
+    overviewSummary: [
+      { prefix: "Don't just watch the hype—play it. Hosted by ", highlight: "JUGS × KERNEL", suffix: " at Jadavpur University Salt Lake Campus on 19–20 December 2026. " },
+      { prefix: "Step up to the ", highlight: "console and arcade gaming arena", suffix: " for live hands-on gameplay sessions throughout the fest." },
+    ],
+    rules: [
+      { prefix: "Open onsite gaming zone taking place on ", highlight: "19–20 December 2026", suffix: " at Jadavpur University, Salt Lake Campus." },
+      { prefix: "Participants must follow station queues, time slots, and instructions from ", highlight: "JUGS & KERNEL coordinators", suffix: " on site." },
+      { prefix: "Handle all consoles, controllers, and arcade setups responsibly; ", highlight: "tampering or misconduct", suffix: " will lead to removal from the zone." },
+    ],
+    format: [
+      {
+        roundTitle: "Onsite Console & Arcade Sessions (19–20 Dec 2026)",
+        points: [
+          { prefix: "Live walk-in console and arcade gameplay stations open at ", highlight: "Jadavpur University Salt Lake Campus", suffix: "." },
+          { prefix: "Hosted by JUGS (Jadavpur University Gaming Society) alongside KERNEL 1.0.", highlight: "", suffix: "" },
         ],
       },
     ],

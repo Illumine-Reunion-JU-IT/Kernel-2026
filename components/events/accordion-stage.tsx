@@ -39,6 +39,7 @@ const ACCENTS: Record<string, { from: string; via: string }> = {
   "hack-sangram": { from: "#d2ccb6", via: "#050308" },
   bgmi: { from: "#00a88f", via: "#050308" },
   "real-cricket": { from: "#1d72b8", via: "#050308" },
+  "experience-zone": { from: "#e40908", via: "#050308" },
 };
 
 /* ─── small sub-components ──────────────────────────────────────────── */

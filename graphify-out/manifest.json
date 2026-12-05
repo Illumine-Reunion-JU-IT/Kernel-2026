@@ -5,12 +5,6 @@
     "ast_hash": "ed69d0b7e09056d44d1b32ce6d32033d",
     "semantic_hash": "ed69d0b7e09056d44d1b32ce6d32033d"
   },
-  "app/about/page.tsx": {
-    "mtime": 1795929348.950315,
-    "seen": 1795930625.213465,
-    "ast_hash": "7ed2dd8b3205f90c3baa84d133f28c6f",
-    "semantic_hash": ""
-  },
   "app/contact/page.tsx": {
     "mtime": 1794659782.0739884,
     "seen": 1794661066.745499,
@@ -30,9 +24,9 @@
     "semantic_hash": ""
   },
   "app/events/page.tsx": {
-    "mtime": 1795597873.2404704,
-    "seen": 1795598742.7325819,
-    "ast_hash": "284a61ab2aec012b5d7c63748e82891b",
+    "mtime": 1796475675.4428544,
+    "seen": 1796475758.908424,
+    "ast_hash": "c7012d4f70fe5b5d26f71e8c9dc668f3",
     "semantic_hash": ""
   },
   "app/layout.tsx": {
@@ -59,12 +53,6 @@
     "ast_hash": "58630650b5507ef917fb64de54d3c010",
     "semantic_hash": ""
   },
-  "app/privacy/page.tsx": {
-    "mtime": 1795929348.951,
-    "seen": 1795930625.213475,
-    "ast_hash": "bbcbaecba2d464aec0aaa710c526fc5e",
-    "semantic_hash": ""
-  },
   "app/robots.ts": {
     "mtime": 1794593744.8788435,
     "seen": 1794594283.856413,
@@ -75,12 +63,6 @@
     "mtime": 1794659776.9630902,
     "seen": 1794661066.745506,
     "ast_hash": "bfee11ac3e28f7b000e6529f4398cd73",
-    "semantic_hash": ""
-  },
-  "app/speakers/page.tsx": {
-    "mtime": 1795929348.9511456,
-    "seen": 1795930625.2134771,
-    "ast_hash": "16792065ddfe9b3635d17f615ea7c170",
     "semantic_hash": ""
   },
   "app/sponsors/page.tsx": {
@@ -258,9 +240,9 @@
     "semantic_hash": "30041c8fdb2f3ccca6dcdfe828fe906f"
   },
   "components/home/events-timeline.tsx": {
-    "mtime": 1795784860.9048386,
-    "seen": 1795785969.875351,
-    "ast_hash": "3e23c557c2e245e4be62bc985ba29470",
+    "mtime": 1796475675.4298828,
+    "seen": 1796475758.908454,
+    "ast_hash": "c405e37b39c44c5ad85bbe3a21782869",
     "semantic_hash": ""
   },
   "components/home/hero-section.tsx": {
@@ -288,9 +270,9 @@
     "semantic_hash": ""
   },
   "components/home/sponsors-preview.tsx": {
-    "mtime": 1795784860.9058447,
-    "seen": 1795785969.875354,
-    "ast_hash": "c06254cb4b9022e09ac87ed899660be4",
+    "mtime": 1796475542.3303924,
+    "seen": 1796475758.908457,
+    "ast_hash": "b948cbb32c2c9049b4ee49494d47aa58",
     "semantic_hash": ""
   },
   "components/home/video-section.tsx": {
@@ -300,15 +282,15 @@
     "semantic_hash": ""
   },
   "components/home/what-is.tsx": {
-    "mtime": 1795930859.110518,
-    "seen": 1795930883.515646,
-    "ast_hash": "62ae1d2910ba5929bc95f2cb68035972",
+    "mtime": 1796475542.3306098,
+    "seen": 1796475758.908459,
+    "ast_hash": "6a4ac8eac65b27566351c70fcd676dca",
     "semantic_hash": ""
   },
   "components/navigation/footer.tsx": {
-    "mtime": 1795784860.9066088,
-    "seen": 1795785969.875357,
-    "ast_hash": "62ad1b7111c97efd65dc854238e192a7",
+    "mtime": 1796475675.4512,
+    "seen": 1796475758.9084601,
+    "ast_hash": "5f2d168bf1eb2b6aef1f54e4b79908b7",
     "semantic_hash": ""
   },
   "components/navigation/mobile-menu.tsx": {
@@ -318,9 +300,9 @@
     "semantic_hash": ""
   },
   "components/navigation/nav-links.ts": {
-    "mtime": 1795784860.9068139,
-    "seen": 1795785969.8753579,
-    "ast_hash": "af916d7560844fd6b00632435407f2ea",
+    "mtime": 1796475542.3312154,
+    "seen": 1796475758.908461,
+    "ast_hash": "62941db949d0b6ee66d375067e7e6a1e",
     "semantic_hash": ""
   },
   "components/navigation/navbar.tsx": {
@@ -432,9 +414,9 @@
     "semantic_hash": ""
   },
   "data/events.json": {
-    "mtime": 1795597873.2430315,
-    "seen": 1795598742.732634,
-    "ast_hash": "05a529d8d621c6f0439e8b708a9c6d1c",
+    "mtime": 1796475675.3595915,
+    "seen": 1796475758.908473,
+    "ast_hash": "1bf6dd07b7a7dd330693b245d48388d3",
     "semantic_hash": ""
   },
   "data/faq.json": {
@@ -462,9 +444,9 @@
     "semantic_hash": "05c2431d321ec88a5c5cb7056424f5ff"
   },
   "data/sponsors.json": {
-    "mtime": 1795784860.9074762,
-    "seen": 1795785969.875374,
-    "ast_hash": "d4ef969a7f48983ca693d2421220833b",
+    "mtime": 1796475542.3314562,
+    "seen": 1796475758.9084768,
+    "ast_hash": "70229acb735fc12a511701c72a185a45",
     "semantic_hash": ""
   },
   "eslint.config.mjs": {
@@ -624,9 +606,9 @@
     "semantic_hash": "e3c5ca2d777096dfee5caf7cace51bc6"
   },
   "components/events/accordion-stage.tsx": {
-    "mtime": 1796048326.8554027,
-    "seen": 1796048407.797942,
-    "ast_hash": "25eec0643074a02477ca1d1166c0ff65",
+    "mtime": 1796475675.3887591,
+    "seen": 1796475758.908448,
+    "ast_hash": "bc05e29c2c5d61d22365f4b8a4aaed4b",
     "semantic_hash": ""
   },
   "AGENTS.md": {
@@ -762,9 +744,9 @@
     "semantic_hash": ""
   },
   "components/event-orbital-stage.tsx": {
-    "mtime": 1796048357.2619975,
-    "seen": 1796048407.797941,
-    "ast_hash": "b43d86b443038825a372afb8a2a739bb",
+    "mtime": 1796475743.5413685,
+    "seen": 1796475758.908447,
+    "ast_hash": "0808811022581f077211a0467c010d1d",
     "semantic_hash": ""
   },
   "public/images/event_slug_design.jpeg": {
@@ -1086,9 +1068,9 @@
     "semantic_hash": ""
   },
   "data/event-dossiers.ts": {
-    "mtime": 1795597873.2427635,
-    "seen": 1795598742.732634,
-    "ast_hash": "23420563234e2808691c4d620c70c573",
+    "mtime": 1796475743.5245888,
+    "seen": 1796475758.908472,
+    "ast_hash": "345faadd9ab92425f09064b1f1fe9215",
     "semantic_hash": ""
   },
   "components/core-committee/committee-under-construction.tsx": {
@@ -1566,9 +1548,45 @@
     "semantic_hash": ""
   },
   "components/home/workshop-preview.tsx": {
-    "mtime": 1795785958.95525,
-    "seen": 1795785969.875356,
-    "ast_hash": "e79e7d90d3c07a2c8f5552b75829de9f",
+    "mtime": 1796475705.4460285,
+    "seen": 1796475758.908459,
+    "ast_hash": "d04e4550a23a4aac086d2c8a8d0c412e",
+    "semantic_hash": ""
+  },
+  "public/images/events/experience-zone.jpg": {
+    "mtime": 1796475675.3428085,
+    "seen": 1796475758.9085429,
+    "ast_hash": "80cb7a5269ee2116beb6901b6d163710",
+    "semantic_hash": ""
+  },
+  "public/images/sponsors/xyz-logo-color.png": {
+    "mtime": 1796475542.3315816,
+    "seen": 1796475758.9085782,
+    "ast_hash": "2fa10f7e9b208a7194eb627f7aa2c796",
+    "semantic_hash": ""
+  },
+  "public/images/sponsors/xyz-logo-color.svg": {
+    "mtime": 1796475542.331674,
+    "seen": 1796475758.9085782,
+    "ast_hash": "712b2627efacfbe1561ef10d704be1e1",
+    "semantic_hash": ""
+  },
+  "public/images/sponsors/xyz-logo-white.png": {
+    "mtime": 1796475542.3317633,
+    "seen": 1796475758.908579,
+    "ast_hash": "31a0965c8b06ca7d5cdba6e4ae53810f",
+    "semantic_hash": ""
+  },
+  "public/images/sponsors/xyz-logo-white.svg": {
+    "mtime": 1796475542.3318398,
+    "seen": 1796475758.908579,
+    "ast_hash": "9bddfeb8a749f73a7376e64c0dd421a5",
+    "semantic_hash": ""
+  },
+  "public/images/workshop/react-kolkata.jpg": {
+    "mtime": 1796475542.332111,
+    "seen": 1796475758.908581,
+    "ast_hash": "ca909aba9e79f3381996df90d2ceb9cf",
     "semantic_hash": ""
   },
   "package-lock.json": {

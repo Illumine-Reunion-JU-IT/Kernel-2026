@@ -1131,7 +1131,12 @@ export function EventOrbitalStage({
                   transform: "translate(-50%, -50%)",
                   transformStyle: "preserve-3d",
                   width: "clamp(260px, 34vw, 345px)",
-                  aspectRatio: event.slug === "hack-sangram" ? "1 / 1" : "4 / 5.4",
+                  aspectRatio:
+                    event.slug === "hack-sangram"
+                      ? "1 / 1"
+                      : event.slug === "experience-zone"
+                        ? "4 / 5"
+                        : "4 / 5.4",
                   zIndex: 20,
                   cursor: "pointer",
                   touchAction: "pan-y",
@@ -1491,14 +1496,16 @@ export function EventOrbitalStage({
                 </div>
               </div>
 
-              {/* Prize Pool */}
+              {/* Prize Pool / Highlight Stat */}
               <div>
                 <h2 className="display text-base sm:text-lg tracking-wide text-[#ff3b30] border-b border-[#ff3b30]/40 pb-1.5 mb-3.5">
-                  PRIZE POOL
+                  {dossier.highlightLabel || "PRIZE POOL"}
                 </h2>
                 <div className="pt-2">
                   <span className="condensed text-4xl sm:text-5xl lg:text-[3.5rem] text-white tracking-tight drop-shadow-[0_0_28px_rgba(228,9,8,0.5)] leading-none">
-                    {dossier.prizePool.startsWith("₹") ? dossier.prizePool : `₹${dossier.prizePool}`}
+                    {dossier.highlightLabel || dossier.prizePool.startsWith("₹")
+                      ? dossier.prizePool
+                      : `₹${dossier.prizePool}`}
                   </span>
                 </div>
               </div>

@@ -14,6 +14,7 @@ const COMPETITIONS = [
   { label: "Hojohborolo (Tech Sprint)", href: "/events/hojohborolo" },
   { label: "BGMI (Esports)", href: "/events/bgmi" },
   { label: "Real Cricket (Esports)", href: "/events/real-cricket" },
+  { label: "Experience Zone (Gaming)", href: "/events/experience-zone" },
 ];
 
 export function Footer() {

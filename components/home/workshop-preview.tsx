@@ -176,7 +176,7 @@ export function WorkshopPreview() {
             </span>
 
             <div className="flex items-center justify-between border-b border-white/10 pb-3 font-mono text-[10px] uppercase tracking-[0.2em] text-sand-dim">
-              <span>/// Community Partner</span>
+              <span>{"/// Community Partner"}</span>
               <span className="text-signal">19 DEC · 10 AM</span>
             </div>
 
@@ -238,7 +238,7 @@ export function WorkshopPreview() {
             <div className="relative my-6 space-y-6">
               <div>
                 <p className="font-mono text-xs uppercase tracking-[0.22em] text-signal">
-                  /// Featured Session
+                  {"/// Featured Session"}
                 </p>
                 <h3 className="display mt-2 text-[clamp(1.9rem,3.8vw,3.1rem)] text-sand">
                   React Kolkata <span className="outline-text">× JU</span>

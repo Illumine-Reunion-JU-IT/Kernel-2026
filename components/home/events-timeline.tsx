@@ -220,7 +220,7 @@ export function EventsTimeline() {
 
       <div className="container relative">
         <p className="section-kicker mb-3 text-sand-dim"><span className="slashes" />The lineup</p>
-        <h2 id="events-title" className="display section-title max-w-4xl">Six ways to <span className="text-signal">compete</span></h2>
+        <h2 id="events-title" className="display section-title max-w-4xl">Seven ways to <span className="text-signal">compete</span></h2>
 
         {list.length === 0 ? (
           <EmptyState className="mt-10" title="Events to be announced" message="The full lineup will appear here once the organising team confirms it." action={<Button href="/events">Events page</Button>} />
