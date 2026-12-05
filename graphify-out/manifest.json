@@ -1068,9 +1068,9 @@
     "semantic_hash": ""
   },
   "data/event-dossiers.ts": {
-    "mtime": 1796475743.5245888,
-    "seen": 1796475758.908472,
-    "ast_hash": "345faadd9ab92425f09064b1f1fe9215",
+    "mtime": 1796477884.0859904,
+    "seen": 1796477968.8094652,
+    "ast_hash": "7a1a8d7cfa79faebf23858128226f5e2",
     "semantic_hash": ""
   },
   "components/core-committee/committee-under-construction.tsx": {
@@ -1464,9 +1464,9 @@
     "semantic_hash": ""
   },
   "details/Hack Sangram \u2014 Official Event Information Brochure.pdf": {
-    "mtime": 1795597873.246045,
-    "seen": 1795598742.732652,
-    "ast_hash": "68f8743d3ef580dbd2f813f7e9716e4c",
+    "mtime": 1796477949.3245227,
+    "seen": 1796477968.809482,
+    "ast_hash": "f1360668492e753d8bd469add16b360c",
     "semantic_hash": ""
   },
   "details/Hojohborolo - Event Information Brochure.pdf": {
@@ -1494,9 +1494,9 @@
     "semantic_hash": ""
   },
   "public/details/hack-sangram.pdf": {
-    "mtime": 1795597873.2548292,
-    "seen": 1795598742.732655,
-    "ast_hash": "68f8743d3ef580dbd2f813f7e9716e4c",
+    "mtime": 1796477949.3235552,
+    "seen": 1796477968.8094862,
+    "ast_hash": "f1360668492e753d8bd469add16b360c",
     "semantic_hash": ""
   },
   "public/details/hojohborolo.pdf": {

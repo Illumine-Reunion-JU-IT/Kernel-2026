@@ -204,7 +204,7 @@ export const EVENT_DOSSIERS: Record<string, EventDossier> = {
     ],
     rules: [
       { prefix: "Teams must consist of 2–4 members, including ", highlight: "at least one female candidate", suffix: "; cross-college teams are permitted." },
-      { prefix: "Compulsory dual registration: Every participant must register through Unstop and complete the ", highlight: "fee verification Google Form (₹50 per person)", suffix: "." },
+      { prefix: "Compulsory registration: Every participant must register through the official ", highlight: "Unstop portal", suffix: " before the 16 December 2026 deadline; a participant can be part of only one team." },
       { prefix: "Original work: All solutions must be developed during the allotted 12-hour hackathon duration; ", highlight: "previously developed projects cannot be presented", suffix: "." },
       { prefix: "Open-source libraries, APIs, and AI-assisted development tools are permitted, provided ", highlight: "any pre-existing code or templates are declared", suffix: "." },
       { prefix: "Working prototype mandatory: Teams must demonstrate their live working prototype to the judging panel; ", highlight: "slide-only pitches are disqualified", suffix: "." },
