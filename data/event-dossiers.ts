@@ -351,7 +351,8 @@ export const EVENT_DOSSIERS: Record<string, EventDossier> = {
       },
     ],
     contacts: [
-      { name: "Organizing Committee", phone: "+91 8276991374" },
+      { name: "Sauhardya Hazra", phone: "+91 94335 51065" },
+      { name: "Yasir Ahmed", phone: "+91 7463 874 537" },
     ],
   },
 };
