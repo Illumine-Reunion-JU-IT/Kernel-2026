@@ -2,7 +2,15 @@
 
 import { useState, useRef, useEffect, type FormEvent } from "react";
 import Image from "next/image";
+import emailjs from "@emailjs/browser";
 import { gsap } from "@/lib/gsap";
+
+const EMAILJS_SERVICE_ID =
+  process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || "service_3zwjap2";
+const EMAILJS_TEMPLATE_ID =
+  process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || "template_v05rd9q";
+const EMAILJS_PUBLIC_KEY =
+  process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || "rJOCFH6ZJIS10dIz9";
 
 export interface ContactFormData {
   name: string;
@@ -83,12 +91,20 @@ export function ContactSection({
       if (onSubmitMessage) {
         await onSubmitMessage(form);
       } else {
-        const res = await fetch("/api/contact", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(form),
-        });
-        if (!res.ok) throw new Error("Failed to transmit");
+        await emailjs.send(
+          EMAILJS_SERVICE_ID,
+          EMAILJS_TEMPLATE_ID,
+          {
+            name: form.name,
+            from_name: form.name,
+            phone: form.phone,
+            subject: form.subject || "KERNEL 1.0 Contact Inquiry",
+            message: form.message,
+            title: form.subject || "KERNEL 1.0 Contact Inquiry",
+            to_email: email,
+          },
+          { publicKey: EMAILJS_PUBLIC_KEY }
+        );
       }
       setStatus("sent");
       setForm({ name: "", phone: "", subject: "", message: "" });
