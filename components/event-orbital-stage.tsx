@@ -219,9 +219,9 @@ function ThumbnailLightbox({
 /* ─── Main Component ─────────────────────────────────────────────── */
 /* ─── Static Event Brochure Mapping ────────────────────────────── */
 const EVENT_BROCHURES: Record<string, string> = {
-  "mogoj-dholai": "/details/mogoj-dholai.pdf",
-  "hojohborolo": "/details/hojohborolo.pdf",
-  "data-nilaam": "/details/data-nilaam.pdf",
+  "mogoj-dholai": "/details/mogoj-dholai.pdf?v=2",
+  "hojohborolo": "/details/hojohborolo.pdf?v=2",
+  "data-nilaam": "/details/data-nilaam.pdf?v=2",
   "hack-sangram": "/details/hack-sangram.pdf",
 };
 

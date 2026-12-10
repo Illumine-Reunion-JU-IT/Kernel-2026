@@ -47,7 +47,7 @@ export const EVENT_DOSSIERS: Record<string, EventDossier> = {
     mode: "Hybrid (Online Qualifier + Onsite Finale)",
     teamSize: "Individual (1 Member)",
     prizePool: "6,000",
-    brochureUrl: "/details/mogoj-dholai.pdf",
+    brochureUrl: "/details/mogoj-dholai.pdf?v=2",
     timeline: {
       prelims: "11 Dec 2026 (8:00 PM – 9:00 PM IST, Online)",
       finals: "19 Dec 2026 (12:00 PM – 2:00 PM IST, Onsite)",
@@ -95,7 +95,7 @@ export const EVENT_DOSSIERS: Record<string, EventDossier> = {
     mode: "Hybrid (Online OA + Onsite Sprint)",
     teamSize: "2-3 Members",
     prizePool: "6,000",
-    brochureUrl: "/details/hojohborolo.pdf",
+    brochureUrl: "/details/hojohborolo.pdf?v=2",
     timeline: {
       prelims: "11 Dec 2026 (7:00 PM – 10:00 PM, Online OA)",
       finals: "19 Dec 2026 (2:00 PM – 5:00 PM, Onsite Sprint)",
@@ -143,7 +143,7 @@ export const EVENT_DOSSIERS: Record<string, EventDossier> = {
     mode: "Hybrid (Online Prelim + Onsite Finale)",
     teamSize: "2-4 Members",
     prizePool: "6,000",
-    brochureUrl: "/details/data-nilaam.pdf",
+    brochureUrl: "/details/data-nilaam.pdf?v=2",
     timeline: {
       prelims: "12 Dec 2026 (6:00 PM – 9:00 PM IST, Online)",
       finals: "19 Dec 2026 (5:00 PM – 8:00 PM IST, Onsite)",

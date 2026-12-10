@@ -1,17 +1,17 @@
-# Graph Report - Kernel-2026  (2026-12-05)
+# Graph Report - Kernel-2026  (2026-12-10)
 
 ## Corpus Check
-- 108 files · ~41,587 words
+- 108 files · ~41,650 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 11 file(s) not represented in the graph (top: (none) 8, .example 1, .ttf 1)
 
 ## Summary
-- 412 nodes · 729 edges · 71 communities (13 shown, 58 thin omitted)
+- 414 nodes · 733 edges · 71 communities (13 shown, 58 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 10 edges (avg confidence: 0.89)
 - Token cost: 3,550 input · 1,700 output
 
 ## Graph Freshness
-- Built from commit: `0e17011e`
+- Built from commit: `b0a700dc`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -44,22 +44,22 @@
 4. `cn()` - 25 edges
 5. `compilerOptions` - 16 edges
 6. `KernelLogo()` - 12 edges
-7. `scrollToElement()` - 12 edges
-8. `Button()` - 12 edges
+7. `Button()` - 12 edges
+8. `scrollToElement()` - 12 edges
 9. `HomePage()` - 10 edges
-10. `EventsTimeline()` - 9 edges
+10. `ClubGallery()` - 9 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `CoreCommitteePage()` --calls--> `CommitteeShowcase()`  [EXTRACTED]
+  app/core-committee/page.tsx → components/core-committee/committee-showcase.tsx
 - `EventsPage()` --calls--> `publicOnly()`  [EXTRACTED]
   app/events/page.tsx → lib/content.ts
-- `BladeProps` --references--> `EventItem`  [EXTRACTED]
-  components/events/accordion-stage.tsx → types/index.ts
-- `Blade()` --calls--> `cn()`  [EXTRACTED]
-  components/events/accordion-stage.tsx → lib/utils.ts
-- `MobileShowcaseProps` --references--> `EventItem`  [EXTRACTED]
-  components/events/accordion-stage.tsx → types/index.ts
-- `MobileEventShowcase()` --calls--> `cn()`  [EXTRACTED]
-  components/events/accordion-stage.tsx → lib/utils.ts
+- `GalleryPage()` --calls--> `ClubGallery()`  [EXTRACTED]
+  app/gallery/page.tsx → components/gallery/club-gallery.tsx
+- `RootLayout()` --calls--> `Footer()`  [EXTRACTED]
+  app/layout.tsx → components/navigation/footer.tsx
+- `RootLayout()` --calls--> `Navbar()`  [EXTRACTED]
+  app/layout.tsx → components/navigation/navbar.tsx
 
 ## Import Cycles
 - None detected.
@@ -75,8 +75,8 @@ Cohesion: 0.13
 Nodes (16): body, condensed, display, metadata, mono, RootLayout(), serif, viewport (+8 more)
 
 ### Community 2 - "Root Layout & Global Styling"
-Cohesion: 0.06
-Nodes (45): dependencies, gsap@^3.15.1, leaflet@^1.9.4, lenis@^1.3.27, next@16.4.6, react@^19.0.0, react-dom@^19.0.0, three@^0.187.0 (+37 more)
+Cohesion: 0.05
+Nodes (47): dependencies, @emailjs/browser@^5.0.3, gsap@^3.15.1, leaflet@^1.9.4, lenis@^1.3.27, next@16.4.6, react@^19.0.0, react-dom@^19.0.0 (+39 more)
 
 ### Community 3 - "Brand Logos & Error Handling"
 Cohesion: 0.07
@@ -127,16 +127,16 @@ Nodes (5): fs, members, path, run(), sharp
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `next` connect `Brand Logos & Error Handling` to `Project Dependencies & Tooling`, `layout.tsx`, `Root Layout & Global Styling`, `Static Routes & Contact Handlers`, `club-gallery.tsx`, `Dynamic Event Page Slug Routing`, `events-timeline.tsx`, `accordion-stage.tsx`?**
-  _High betweenness centrality (0.185) - this node is a cross-community bridge._
+  _High betweenness centrality (0.186) - this node is a cross-community bridge._
 - **What connects `Brand Color Palette`, `Jadavpur University Logo`, `KERNEL Brand Logo` to the rest of the system?**
   _11 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Project Dependencies & Tooling` be split into smaller, more focused modules?**
   _Cohesion score 0.09415584415584416 - nodes in this community are weakly interconnected._
 - **Why does `react` connect `Project Dependencies & Tooling` to `layout.tsx`, `Root Layout & Global Styling`, `Brand Logos & Error Handling`, `Static Routes & Contact Handlers`, `club-gallery.tsx`, `Dynamic Event Page Slug Routing`, `events-timeline.tsx`, `accordion-stage.tsx`?**
-  _High betweenness centrality (0.096) - this node is a cross-community bridge._
+  _High betweenness centrality (0.097) - this node is a cross-community bridge._
 - **Should `layout.tsx` be split into smaller, more focused modules?**
   _Cohesion score 0.12554112554112554 - nodes in this community are weakly interconnected._
 - **Why does `cn()` connect `events-timeline.tsx` to `accordion-stage.tsx`, `Brand Logos & Error Handling`, `club-gallery.tsx`?**
   _High betweenness centrality (0.026) - this node is a cross-community bridge._
 - **Should `Root Layout & Global Styling` be split into smaller, more focused modules?**
-  _Cohesion score 0.05673758865248227 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.054693877551020405 - nodes in this community are weakly interconnected._

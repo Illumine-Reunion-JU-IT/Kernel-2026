@@ -414,9 +414,9 @@
     "semantic_hash": ""
   },
   "data/events.json": {
-    "mtime": 1796478266.4429774,
-    "seen": 1796478303.959239,
-    "ast_hash": "b6a3ae270ff5c1f1cb3ffb87dc0760a8",
+    "mtime": 1796926000.5085783,
+    "seen": 1796926022.840799,
+    "ast_hash": "46799ccafa93fe01c2e34a4fa605eaa9",
     "semantic_hash": ""
   },
   "data/faq.json": {
@@ -492,9 +492,9 @@
     "semantic_hash": "f213936b69d7ea5a1f0d3735979d888f"
   },
   "package.json": {
-    "mtime": 1795784860.9156115,
-    "seen": 1795785969.8753788,
-    "ast_hash": "22098a00a8d5c2d50feebc193d0c49e1",
+    "mtime": 1796924260.0542428,
+    "seen": 1796926022.8408089,
+    "ast_hash": "59e6a78f41f9c2f157ae8ed07a54ae0f",
     "semantic_hash": ""
   },
   "postcss.config.mjs": {
@@ -726,9 +726,9 @@
     "semantic_hash": "b801f73440a77002263b45a808761691"
   },
   "components/contact-section.tsx": {
-    "mtime": 1795784860.9026773,
-    "seen": 1795785969.8753338,
-    "ast_hash": "e0245d235a4a5806a6ee4ba750cc0419",
+    "mtime": 1796924260.048547,
+    "seen": 1796926022.84076,
+    "ast_hash": "6e427b088cdb21fea0ec380baae1ed6e",
     "semantic_hash": ""
   },
   "public/images/statue-bust.jpeg": {
@@ -744,9 +744,9 @@
     "semantic_hash": ""
   },
   "components/event-orbital-stage.tsx": {
-    "mtime": 1796475743.5413685,
-    "seen": 1796475758.908447,
-    "ast_hash": "0808811022581f077211a0467c010d1d",
+    "mtime": 1796926000.554233,
+    "seen": 1796926022.840773,
+    "ast_hash": "8a0e20ca1ecbf41bf6939eeeb4ba084c",
     "semantic_hash": ""
   },
   "public/images/event_slug_design.jpeg": {
@@ -1068,9 +1068,9 @@
     "semantic_hash": ""
   },
   "data/event-dossiers.ts": {
-    "mtime": 1796478288.0182495,
-    "seen": 1796478303.9592378,
-    "ast_hash": "015d246d7db9481246c077b2ae53f7e8",
+    "mtime": 1796926000.5248055,
+    "seen": 1796926022.840799,
+    "ast_hash": "efdf16aab123c246154d9a5191d2c970",
     "semantic_hash": ""
   },
   "components/core-committee/committee-under-construction.tsx": {
@@ -1470,27 +1470,27 @@
     "semantic_hash": ""
   },
   "details/Hojohborolo - Event Information Brochure.pdf": {
-    "mtime": 1795597873.2471797,
-    "seen": 1795598742.732652,
-    "ast_hash": "cd36aca98fabe31c20bd52ae09d68815",
+    "mtime": 1796925984.2589893,
+    "seen": 1796926022.840817,
+    "ast_hash": "ce4a609428a9d8af7da8f55ab92f4ae7",
     "semantic_hash": ""
   },
   "details/Mogoj Dholai \u2014 Official Event Information Brochure.pdf": {
-    "mtime": 1795597873.2494113,
-    "seen": 1795598742.7326531,
-    "ast_hash": "55ef35a0fb26ba67a6a6099e7a1fbc49",
+    "mtime": 1796925984.2616384,
+    "seen": 1796926022.840818,
+    "ast_hash": "2ae6031165bb613a6464a0bb7984e27f",
     "semantic_hash": ""
   },
   "details/brochure.pdf": {
-    "mtime": 1795597873.2508464,
-    "seen": 1795598742.732654,
-    "ast_hash": "b4cc95f7db8e2fb1e8ec055ab31906ce",
+    "mtime": 1796925984.2603276,
+    "seen": 1796926022.840819,
+    "ast_hash": "c11de93d63a9810011dd8f5c3a9a8605",
     "semantic_hash": ""
   },
   "public/details/data-nilaam.pdf": {
-    "mtime": 1795597873.2543333,
-    "seen": 1795598742.732654,
-    "ast_hash": "b4cc95f7db8e2fb1e8ec055ab31906ce",
+    "mtime": 1796925984.2556005,
+    "seen": 1796926022.840819,
+    "ast_hash": "c11de93d63a9810011dd8f5c3a9a8605",
     "semantic_hash": ""
   },
   "public/details/hack-sangram.pdf": {
@@ -1500,15 +1500,15 @@
     "semantic_hash": ""
   },
   "public/details/hojohborolo.pdf": {
-    "mtime": 1795597873.2552528,
-    "seen": 1795598742.7326562,
-    "ast_hash": "cd36aca98fabe31c20bd52ae09d68815",
+    "mtime": 1796925984.2536669,
+    "seen": 1796926022.840821,
+    "ast_hash": "ce4a609428a9d8af7da8f55ab92f4ae7",
     "semantic_hash": ""
   },
   "public/details/mogoj-dholai.pdf": {
-    "mtime": 1795597873.2556872,
-    "seen": 1795598742.7326562,
-    "ast_hash": "55ef35a0fb26ba67a6a6099e7a1fbc49",
+    "mtime": 1796925984.2572155,
+    "seen": 1796926022.840821,
+    "ast_hash": "2ae6031165bb613a6464a0bb7984e27f",
     "semantic_hash": ""
   },
   "public/images/events/data-nilam.jpeg": {
@@ -1590,9 +1590,9 @@
     "semantic_hash": ""
   },
   "package-lock.json": {
-    "mtime": 1795784860.9146945,
-    "seen": 1795785969.875474,
-    "ast_hash": "c9953a360bdb5a34b31d583d313af557",
+    "mtime": 1796924695.123076,
+    "seen": 1796926022.8409128,
+    "ast_hash": "e55e4f01aad3bea60e97d05072f02ae8",
     "semantic_hash": ""
   }
 }
